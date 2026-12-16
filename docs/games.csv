@@ -210,7 +210,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 420290,Blackwake,,,0,free,4.66,1,8,0.8,,80.7,26053,"No critic score yet, so player reviews carry the quality rating."
 1686940,Bopl Battle,9.99,,0,paid,39.92,4,10,23.7,,97.2,25933,"No critic score yet, so player reviews carry the quality rating."
 631510,Devil May Cry HD Collection,29.99,,0,paid,41.72,4,9,27.1,,93.4,25866,"No critic score yet, so player reviews carry the quality rating."
-756800,Contraband Police,10.79,29.99,64,paid,31.51,3,9,16.2,77,95.0,25820,
+756800,Contraband Police,29.99,,0,paid,31.51,3,9,16.2,77,95.0,25820,
 1583230,High On Life,39.99,,0,paid,26.33,2,9,12.0,,89.0,25780,"No critic score yet, so player reviews carry the quality rating."
 1044720,Farthest Frontier,34.99,,0,paid,53.04,5,9,48.9,83,86.0,25594,
 1432860,Sun Haven,7.49,24.99,70,paid,53.56,5,8,52.7,,80.5,25580,"No critic score yet, so player reviews carry the quality rating."
@@ -451,7 +451,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 961200,Predecessor,,,0,free,55.17,6,7,60.4,,71.4,17789,"No critic score yet, so player reviews carry the quality rating."
 219890,Antichamber,19.99,,0,paid,20.85,2,9,7.7,82,95.1,17782,
 865360,We Were Here Together,12.99,,0,paid,19.15,2,8,7.4,77,81.7,17763,
-1296610,Peglin,11.99,19.99,40,paid,45.22,4,8,35.4,,83.7,17717,"No critic score yet, so player reviews carry the quality rating."
+1296610,Peglin,19.99,,0,paid,45.22,4,8,35.4,,83.7,17717,"No critic score yet, so player reviews carry the quality rating."
 246420,Kingdom Rush  - Tower Defense,9.99,,0,paid,25.81,2,10,10.7,,97.2,17659,"No critic score yet, so player reviews carry the quality rating."
 1954200,Kena: Bridge of Spirits,39.99,,0,paid,30.91,3,9,15.9,83,92.0,17638,
 1371580,Myth of Empires,29.99,,0,paid,88.4,9,7,281.7,,67.6,17628,"No critic score yet, so player reviews carry the quality rating."
@@ -834,7 +834,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1440360,Tanks in Labyrinth,0.99,,0,paid,9.7,1,9,2.2,,91.0,221,"No critic score yet, so player reviews carry the quality rating."
 1449780,Cyberwar: Neon City,17.99,,0,paid,23.01,2,9,9.4,,90.0,220,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1461770,Fantasy Tavern Sextet -Vol.2 Adventurer's Days-,12.99,,0,paid,22.16,2,9,8.9,,88.6,220,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1432750,Chionophile,0.74,0.99,25,paid,5.18,1,9,0.8,,86.4,213,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1432750,Chionophile,0.99,,0,paid,5.18,1,9,0.8,,86.4,213,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1451680,Game Master Engine,,,0,free,7.41,1,8,1.6,,78.8,208,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1442170,KILLRUN,4.99,,0,paid,16.63,2,6,6.3,,63.2,204,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1448610,NIRO,17.99,,0,paid,5.47,1,7,1.0,,74.5,200,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
@@ -877,7 +877,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1458690,Mango,9.99,,0,paid,22.8,2,9,9.2,,90.3,134,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1437750,Stellar Monarch 2,24.99,,0,paid,27.59,3,9,13.1,,88.6,132,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1441570,Cubiscape 2,,,0,free,20.5,2,9,7.7,,90.1,131,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1434320,Fast & Furious: Spy Racers Rise of SH1FT3R,7.99,39.99,80,paid,10.35,1,5,3.2,,51.5,130,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1434320,Fast & Furious: Spy Racers Rise of SH1FT3R,39.99,,0,paid,10.35,1,5,3.2,,51.5,130,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1443630,Turbo Sloths,9.99,,0,paid,9.22,1,9,2.1,,85.9,128,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1464550,RagingBlasters,14.99,,0,paid,15.52,1,10,4.4,,99.2,126,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1432200,Not Another Weekend,9.99,,0,paid,15.84,1,9,5.1,75,93.6,125,Playtime is based on only a few players.
