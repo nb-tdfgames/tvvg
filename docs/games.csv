@@ -3,10 +3,11 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 553850,HELLDIVERS 2,29.99,39.99,25,paid,82.49,8,8,190.1,,75.6,1164354,"No critic score yet, so player reviews carry the quality rating."
 1174180,Red Dead Redemption 2,14.99,59.99,75,paid,68.13,6,9,81.0,93,92.5,922133,
 739630,Phasmophobia,13.99,19.99,30,paid,66.24,6,9,73.3,,94.4,840088,"No critic score yet, so player reviews carry the quality rating."
+242760,The Forest,3.79,19.99,81,paid,39.84,4,9,24.6,83,95.5,683204,
 322170,Geometry Dash,2.49,4.99,50,paid,69.72,6,9,85.5,,93.0,645743,"No critic score yet, so player reviews carry the quality rating."
 1966720,Lethal Company,9.99,,0,paid,49.58,4,10,36.7,,97.0,511087,"No critic score yet, so player reviews carry the quality rating."
-108600,Project Zomboid,16.74,24.99,33,paid,86.07,8,9,159.7,,93.8,483982,"No critic score yet, so player reviews carry the quality rating."
 3241660,R.E.P.O.,6.49,9.99,35,paid,49.92,4,10,37.7,,96.0,425865,"No critic score yet, so player reviews carry the quality rating."
+284160,BeamNG.drive,19.99,24.99,20,paid,66.58,6,10,71.1,,97.2,420215,"No critic score yet, so player reviews carry the quality rating."
 648800,Raft,13.39,19.99,33,paid,46.1,4,9,33.2,,93.0,378980,"No critic score yet, so player reviews carry the quality rating."
 1326470,Sons Of The Forest,8.09,29.99,73,paid,44.37,4,9,32.4,,88.5,321011,"No critic score yet, so player reviews carry the quality rating."
 1118200,People Playground,0.99,9.99,90,paid,80.45,7,10,117.7,,97.9,319980,"No critic score yet, so player reviews carry the quality rating."
@@ -20,32 +21,38 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 3590,Plants vs. Zombies GOTY Edition,4.99,,0,paid,38.99,3,10,23.0,87,97.7,156220,
 570940,DARK SOULS: REMASTERED,39.99,,0,paid,50.89,5,9,41.8,84,92.4,155717,
 1782210,Crab Game,,,0,free,13.18,1,9,3.6,,91.3,150999,"No critic score yet, so player reviews carry the quality rating."
+286690,METRO 2033 Redux,1.99,19.99,90,paid,28.5,3,9,13.4,,92.3,142277,"No critic score yet, so player reviews carry the quality rating."
 1687950,Persona 5 Royal,17.99,59.99,70,paid,83.06,7,10,134.6,95,96.4,140490,
 1671210,DELTARUNE,19.99,24.99,20,paid,50.61,4,10,37.7,,98.1,137609,"No critic score yet, so player reviews carry the quality rating."
+220240,Far Cry 3,3.99,19.99,80,paid,36.21,3,9,21.9,88,87.7,134182,
 335300,DARK SOULS II: Scholar of the First Sin,39.99,,0,paid,57.3,5,8,59.9,79,83.9,132457,
 2835570,Buckshot Roulette,1.79,2.99,40,paid,17.08,2,10,5.4,,95.1,126558,"No critic score yet, so player reviews carry the quality rating."
+222880,Insurgency,1.49,14.99,90,paid,34.01,3,9,19.2,74,91.7,124576,
 376210,The Isle,13.39,19.99,33,paid,62.81,6,8,77.5,,80.2,121419,"No critic score yet, so player reviews carry the quality rating."
 516750,My Summer Car,14.99,,0,paid,56.15,5,9,49.3,,94.9,117884,"No critic score yet, so player reviews carry the quality rating."
 629520,Soundpad,3.99,4.99,20,paid,82.4,7,10,131.6,,96.0,104678,"No critic score yet, so player reviews carry the quality rating."
 1222700,A Way Out,2.99,29.99,90,paid,18.42,2,9,6.7,78,87.9,103194,
 1237950,STAR WARS Battlefront II,3.99,39.99,90,paid,40.07,4,9,26.5,,88.3,100192,"No critic score yet, so player reviews carry the quality rating."
+254700,Resident Evil 4 (2005),4.99,19.99,75,paid,38.65,4,9,23.8,79,94.2,98594,
 1363080,Manor Lords,25.99,39.99,35,paid,46.75,4,8,37.8,,84.1,92026,"No critic score yet, so player reviews carry the quality rating."
 365670,Blender,,,0,free,52.42,5,10,41.8,,96.0,92015,"No critic score yet, so player reviews carry the quality rating."
 1046930,Dota Underlords,,,0,free,47.91,5,8,40.6,,82.2,90940,"No critic score yet, so player reviews carry the quality rating."
 311690,Enter the Gungeon,2.99,14.99,80,paid,51.63,5,9,42.0,84,95.1,89905,
+235460,METAL GEAR RISING: REVENGEANCE,29.99,,0,paid,31.68,3,9,16.0,83,96.0,89106,
 750920,Shadow of the Tomb Raider: Definitive Edition,3.99,39.99,90,paid,32.52,3,8,18.6,77,84.6,88558,
-35140,Batman: Arkham Asylum Game of the Year Edition,2.99,19.99,85,paid,32.32,3,10,16.3,91,96.4,87828,
 823130,Totally Accurate Battlegrounds,,,0,free,20.46,2,9,7.8,,88.5,87794,"No critic score yet, so player reviews carry the quality rating."
+223710,Cry of Fear,,,0,free,27.12,3,9,12.7,,88.7,87658,"No critic score yet, so player reviews carry the quality rating."
 1113000,Persona 4 Golden,9.99,19.99,50,paid,69.8,6,10,82.6,87,97.0,87594,
 1888160,ARMORED CORE VI FIRES OF RUBICON,29.99,59.99,50,paid,55.75,5,9,51.3,86,91.7,86122,
 588430,Fallout Shelter,,,0,free,39.85,4,8,27.4,63,87.8,82880,
+240720,Getting Over It with Bennett Foddy,1.59,7.99,80,paid,24.18,2,8,11.0,,82.3,82598,"No critic score yet, so player reviews carry the quality rating."
+287390,METRO Last Light Redux,1.99,19.99,90,paid,28.55,3,9,14.0,76,91.3,82065,
+239030,"Papers, Please",4.99,9.99,50,paid,27.39,2,10,12.1,85,97.3,80622,
 636480,Ravenfield,10.79,17.99,40,paid,43.53,4,10,28.2,,96.7,80223,"No critic score yet, so player reviews carry the quality rating."
 307690,Sleeping Dogs: Definitive Edition,2.99,19.99,85,paid,41.03,4,9,25.9,,94.1,79823,"No critic score yet, so player reviews carry the quality rating."
-200260,Batman: Arkham City - Game of the Year Edition,3.99,19.99,80,paid,39.72,4,10,24.0,91,96.2,78440,
 331470,Everlasting Summer,,,0,free,31.06,3,9,15.3,,94.4,78187,"No critic score yet, so player reviews carry the quality rating."
 304430,INSIDE,2.49,24.99,90,paid,16.58,1,10,5.1,87,97.0,76023,
-218230,PlanetSide 2,,,0,free,33.58,3,8,20.2,84,80.4,74892,
-17390,SPORE,4.99,19.99,75,paid,35.02,3,9,19.8,84,92.6,72821,
+238460,BattleBlock Theater,4.49,14.99,70,paid,24.99,2,10,10.3,85,97.2,72914,
 3146520,WEBFISHING,4.99,,0,paid,32.91,3,10,16.5,,97.3,70470,"No critic score yet, so player reviews carry the quality rating."
 1328670,Mass Effect Legendary Edition,5.99,59.99,90,paid,74.21,7,9,106.0,86,91.2,67525,
 493520,GTFO,9.99,39.99,75,paid,32.53,3,8,18.7,78,83.9,66903,
@@ -54,55 +61,52 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 870780,CONTROL Ultimate Edition,3.99,39.99,90,paid,39.92,4,9,26.9,85,86.1,64936,
 414700,Outlast 2,1.99,19.99,90,paid,21.66,2,9,8.6,75,90.8,64663,
 360430,Mafia III: Definitive Edition,5.99,29.99,80,paid,42.72,4,6,37.5,,57.4,64434,"No critic score yet, so player reviews carry the quality rating."
-203140,Hitman: Absolution,1.99,19.99,90,paid,28.54,3,9,13.7,79,93.2,63864,
 871720,Ultimate Custom Night,,,0,free,14.88,1,9,4.3,,94.8,62864,"No critic score yet, so player reviews carry the quality rating."
-48000,LIMBO,1.24,12.49,90,paid,16.09,1,9,5.0,88,92.2,62148,
-33230,Assassin's Creed 2,4.99,19.99,75,paid,38.32,4,9,24.1,86,89.5,61670,
 552100,Brick Rigs,13.99,19.99,30,paid,65.48,6,9,70.7,,94.9,59847,"No critic score yet, so player reviews carry the quality rating."
 1089980,The Henry Stickmin Collection,5.99,14.99,60,paid,21.91,2,10,7.9,,98.7,59790,"No critic score yet, so player reviews carry the quality rating."
 319510,Five Nights at Freddy's,4.99,,0,paid,12.31,1,9,3.3,78,93.8,59413,
-50130,Mafia II (Classic),5.99,29.99,80,paid,29.06,3,9,14.1,77,93.8,58785,
 1874880,Arma Reforger,25.99,39.99,35,paid,65.41,6,8,86.4,,79.9,58364,"No critic score yet, so player reviews carry the quality rating."
 880940,Pummel Party,14.99,,0,paid,27.46,3,9,13.0,,88.6,57914,"No critic score yet, so player reviews carry the quality rating."
 1206560,WorldBox - God Simulator,19.99,,0,paid,45.5,4,10,31.4,,95.3,56939,"No critic score yet, so player reviews carry the quality rating."
 1017180,The Long Drive,3.99,15.99,75,paid,36.32,3,9,21.9,,88.3,56479,"No critic score yet, so player reviews carry the quality rating."
 3097560,Liar's Bar,3.49,6.99,50,paid,17.88,2,9,6.1,,89.5,56374,"No critic score yet, so player reviews carry the quality rating."
-22370,Fallout 3: Game of the Year Edition,4.99,19.99,75,paid,39.43,4,8,27.0,91,81.7,56259,
 2531310,The Last of Us Part II Remastered,33.49,49.99,33,paid,47.1,4,9,35.6,,90.9,55954,"No critic score yet, so player reviews carry the quality rating."
 6060,"STAR WARS Battlefront II (Classic, 2005)",4.49,9.99,55,paid,22.97,2,9,9.2,78,94.6,54326,
 2551020,One-armed robber,,,0,free,23.84,2,9,9.9,,91.3,53572,"No critic score yet, so player reviews carry the quality rating."
-10090,Call of Duty: World at War,14.99,19.99,25,paid,22.29,2,9,8.8,83,92.4,53396,
+253230,A Hat in Time,14.99,29.99,50,paid,38.23,3,9,22.5,79,97.8,53512,
+282140,SOMA,5.99,29.99,80,paid,26.97,2,9,12.0,84,95.8,53081,
 1922560,Plants vs. Zombies Garden Warfare 2: Deluxe Edition,8.99,29.99,70,paid,41.15,4,9,27.8,82,90.0,50763,
 1325200,Nioh 2 – The Complete Edition,19.99,49.99,60,paid,64.13,6,9,75.0,86,87.4,50676,
 3070070,TCG Card Shop Simulator,16.99,19.99,15,paid,57.47,5,10,50.9,,96.4,50237,"No critic score yet, so player reviews carry the quality rating."
 2141730,Backrooms: Escape Together,6.99,9.99,30,paid,22.54,2,9,9.2,,88.8,49801,"No critic score yet, so player reviews carry the quality rating."
 2651280,Marvel's Spider-Man 2,40.19,59.99,33,paid,40.58,4,8,28.5,,83.5,48044,"No critic score yet, so player reviews carry the quality rating."
-200210,Realm of the Mad God Exalt,,,0,free,76.32,7,8,130.4,82,82.8,47725,
 1449690,The Walking Dead: The Telltale Definitive Series,4.99,49.99,90,paid,55.23,5,10,46.5,,96.5,47373,"No critic score yet, so player reviews carry the quality rating."
+236430,DARK SOULS II,39.99,,0,paid,55.31,5,9,51.7,91,88.1,46886,
 1987080,Inside the Backrooms,5.94,6.99,15,paid,25.05,2,8,11.9,,79.7,46821,"No critic score yet, so player reviews carry the quality rating."
 412220,DDNet,,,0,free,41.63,4,9,28.6,,87.9,46750,"No critic score yet, so player reviews carry the quality rating."
 3017860,DOOM: The Dark Ages,24.99,49.99,50,paid,39.83,4,9,26.1,,88.5,46263,"No critic score yet, so player reviews carry the quality rating."
 1366800,Crosshair X,4.99,9.99,50,paid,100.89,9,9,339.7,,93.4,45879,"No critic score yet, so player reviews carry the quality rating."
+221910,The Stanley Parable,7.49,14.99,50,paid,13.57,1,9,3.8,88,92.5,45835,
 1876890,Wandering Sword,17.49,24.99,30,paid,62.7,6,9,66.1,80,94.9,45782,
 2000950,Call of Duty: Modern Warfare,14.99,59.99,75,paid,20.65,2,8,8.6,,79.0,45702,"No critic score yet, so player reviews carry the quality rating."
 2212330,Your Only Move Is HUSTLE,3.49,4.99,30,paid,36.66,3,10,20.3,,96.5,45512,"No critic score yet, so player reviews carry the quality rating."
 1562700,SANABI,9.74,14.99,35,paid,27.55,2,10,12.0,,97.2,45280,"No critic score yet, so player reviews carry the quality rating."
+239820,Game Dev Tycoon,3.99,9.99,60,paid,26.48,2,9,12.0,68,95.2,45135,
 601510,Yu-Gi-Oh! Duel Links,,,0,free,67.77,7,8,91.7,,82.8,45013,"No critic score yet, so player reviews carry the quality rating."
 1210320,Potion Craft: Alchemist Simulator,7.99,19.99,60,paid,37.06,3,9,21.6,,93.0,44822,"No critic score yet, so player reviews carry the quality rating."
-204450,Call of Juarez: Gunslinger,1.49,14.99,90,paid,19.9,2,9,7.2,79,95.0,44358,
 751780,Forager,5.99,19.99,70,paid,43.4,4,9,31.3,78,89.5,44123,
 1659420,UNCHARTED: Legacy of Thieves Collection,16.49,49.99,67,paid,38.34,4,9,23.7,,90.6,44110,"No critic score yet, so player reviews carry the quality rating."
 960990,Beyond: Two Souls,0.99,19.99,95,paid,25.61,2,9,11.8,76,87.6,43635,
-32470,STAR WARS Empire at War - Gold Pack,9.99,19.99,50,paid,68.41,6,10,75.5,,97.7,43252,"No critic score yet, so player reviews carry the quality rating."
+242920,Banished,6.79,19.99,66,paid,49.86,5,9,41.8,73,90.4,43352,
 967050,Pacify,1.99,4.99,60,paid,13.81,1,9,4.1,,86.0,42799,"No critic score yet, so player reviews carry the quality rating."
 824270,KovaaK's,7.99,9.99,20,paid,38.82,4,9,23.6,,93.0,42031,"No critic score yet, so player reviews carry the quality rating."
+225080,Brothers - A Tale of Two Sons,14.99,,0,paid,15.37,1,9,4.6,90,94.4,41286,
 2420510,HoloCure - Save the Fans!,,,0,free,39.13,3,10,22.3,,99.0,40798,"No critic score yet, so player reviews carry the quality rating."
 322500,SUPERHOT,7.49,24.99,70,paid,14.87,1,9,4.5,82,91.5,40781,
 555160,Pavlov,17.49,24.99,30,paid,33.38,3,9,18.6,,88.6,40536,"No critic score yet, so player reviews carry the quality rating."
-42680,Call of Duty: Modern Warfare 3 (2011),19.99,39.99,50,paid,22.61,2,9,9.2,,89.0,39883,"No critic score yet, so player reviews carry the quality rating."
+250320,The Wolf Among Us,14.99,,0,paid,25.98,2,10,11.0,85,97.9,40304,
 701160,Kingdom Two Crowns,3.99,19.99,80,paid,39.68,4,9,25.4,,90.2,39875,"No critic score yet, so player reviews carry the quality rating."
 2378900,The Coffin of Andy and Leyley,8.03,11.99,33,paid,30.34,3,10,14.4,,95.9,39567,"No critic score yet, so player reviews carry the quality rating."
-17410,Mirror's Edge,6.99,19.99,65,paid,18.45,2,9,6.7,81,87.7,39386,
 745920,Temtem,8.99,44.99,80,paid,56.32,5,8,58.9,79,81.3,39322,
 993090,Lossless Scaling,5.94,6.99,15,paid,50.09,5,9,40.7,,90.5,39308,"No critic score yet, so player reviews carry the quality rating."
 485510,Nioh: Complete Edition,7.49,49.99,85,paid,51.75,5,8,49.1,84,78.9,39087,
@@ -111,8 +115,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 413410,Danganronpa: Trigger Happy Havoc,1.99,19.99,90,paid,41.1,4,9,26.2,82,96.0,38921,
 2475490,Mouthwashing,9.09,12.99,30,paid,12.91,1,10,3.4,,95.2,38843,"No critic score yet, so player reviews carry the quality rating."
 447530,VA-11 Hall-A: Cyberpunk Bartender Action,10.04,14.99,33,paid,29.28,3,9,13.9,77,97.3,38764,
-10500,Total War: EMPIRE – Definitive Edition,4.99,19.99,75,paid,63.83,6,9,70.8,90,90.6,38171,
-35450,Red Orchestra 2: Heroes of Stalingrad with Rising Storm,1.99,19.99,90,paid,39.87,4,9,25.8,76,92.6,38135,
 1235140,Yakuza: Like a Dragon,6.99,19.99,65,paid,63.16,6,9,67.5,83,94.0,37654,
 1681430,RoboCop: Rogue City,3.99,39.99,90,paid,31.04,3,9,16.8,76,87.0,37578,
 655500,MX Bikes,27.99,34.99,20,paid,52.75,5,9,43.3,,94.3,37425,"No critic score yet, so player reviews carry the quality rating."
@@ -127,7 +129,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 4700,Total War: MEDIEVAL II – Definitive Edition,4.99,19.99,75,paid,72.06,6,10,89.4,,95.6,36529,"No critic score yet, so player reviews carry the quality rating."
 657200,Hand Simulator,1.49,2.99,50,paid,9.25,1,8,2.2,,83.8,36206,"No critic score yet, so player reviews carry the quality rating."
 2909400,FINAL FANTASY VII REBIRTH,7.49,49.99,85,paid,56.06,6,7,61.6,,74.7,36014,"No critic score yet, so player reviews carry the quality rating."
-57300,Amnesia: The Dark Descent,3.99,19.99,80,paid,23.72,2,9,9.6,85,94.6,35783,
 1466060,Tainted Grail: The Fall of Avalon,17.99,44.99,60,paid,56.02,5,9,54.8,80,87.7,35761,
 326460,ShellShock Live,6.99,9.99,30,paid,51.41,5,9,41.7,,92.9,35622,"No critic score yet, so player reviews carry the quality rating."
 2142790,Fields of Mistria,11.19,13.99,20,paid,68.04,6,10,75.3,,97.0,35525,"No critic score yet, so player reviews carry the quality rating."
@@ -138,7 +139,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1262350,SIGNALIS,13.99,19.99,30,paid,27.74,2,10,12.2,,96.6,34708,"No critic score yet, so player reviews carry the quality rating."
 1040200,Crime Scene Cleaner,20.99,29.99,30,paid,51.94,5,10,39.8,,98.1,34535,"No critic score yet, so player reviews carry the quality rating."
 1392820,Milk inside a bag of milk inside a bag of milk,0.74,1.49,50,paid,3.58,1,10,0.4,,96.4,34366,"No critic score yet, so player reviews carry the quality rating."
-32370,STAR WARS Knights of the Old Republic,4.99,9.99,50,paid,48.52,4,9,37.8,,91.1,34033,"No critic score yet, so player reviews carry the quality rating."
+261030,The Walking Dead: Season Two,2.99,14.99,80,paid,24.95,2,9,10.4,80,96.6,34035,
 555570,Infestation: The New Z,,,0,free,42.6,5,5,38.6,,54.1,33888,"No critic score yet, so player reviews carry the quality rating."
 2515020,FINAL FANTASY XVI,19.99,49.99,60,paid,50.64,5,8,47.4,,78.5,33845,"No critic score yet, so player reviews carry the quality rating."
 738060,Freddy Fazbear's Pizzeria Simulator,,,0,free,13.9,1,9,3.9,,93.7,33354,"No critic score yet, so player reviews carry the quality rating."
@@ -148,35 +149,35 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 413420,Danganronpa 2: Goodbye Despair,9.99,19.99,50,paid,50.23,5,9,39.5,83,95.8,32945,
 2680010,The First Berserker: Khazan,35.99,59.99,40,paid,51.91,5,9,46.7,,85.3,32720,"No critic score yet, so player reviews carry the quality rating."
 460790,Bayonetta,5.99,19.99,70,paid,27.41,3,9,12.6,90,92.4,32707,
+225840,Sven Co-op,,,0,free,25.96,2,9,11.2,,93.6,32505,"No critic score yet, so player reviews carry the quality rating."
 2290180,Riders Republic,3.99,39.99,90,paid,13.64,1,8,4.2,,81.8,32489,"No critic score yet, so player reviews carry the quality rating."
 417860,Emily is Away,,,0,free,5.38,1,9,0.9,,88.6,32333,"No critic score yet, so player reviews carry the quality rating."
 1374490,RuneScape: Dragonwilds,20.99,29.99,30,paid,43.09,4,8,32.9,,80.9,32298,"No critic score yet, so player reviews carry the quality rating."
 7670,BioShock,3.99,19.99,80,paid,29.13,3,9,13.7,96,94.0,32233,
-8980,Borderlands Game of the Year,2.99,29.99,90,paid,46.67,4,9,36.0,81,89.7,31907,
+288160,The Room,0.99,4.99,80,paid,13.55,1,9,3.7,73,97.7,31823,
 960910,Heavy Rain,0.99,19.99,95,paid,25.19,2,8,11.7,75,85.7,31660,
-47810,Dragon Age: Origins - Ultimate Edition,5.99,29.99,80,paid,53.43,5,9,49.1,91,85.6,31499,
-41700,S.T.A.L.K.E.R.: Call of Pripyat,19.99,,0,paid,35.03,3,9,19.5,80,95.7,31436,
+299740,Miscreated,14.99,29.99,50,paid,34.77,4,7,23.3,,65.9,31579,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1180380,Stay Out,,,0,free,24.41,2,7,12.0,,69.3,31316,"No critic score yet, so player reviews carry the quality rating."
-19680,Alice: Madness Returns,1.99,9.99,80,paid,32.67,3,9,18.0,75,90.8,31058,
 393420,Hurtworld,8.74,24.99,65,paid,57.5,6,8,64.7,,76.1,30955,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1029690,Sniper Elite 5,4.99,49.99,90,paid,32.47,3,8,18.7,79,83.8,30820,
 1421250,Tiny Bunny,7.69,10.99,30,paid,28.0,3,8,14.2,,83.0,30679,"No critic score yet, so player reviews carry the quality rating."
 2420110,Horizon Forbidden West Complete Edition,29.99,59.99,50,paid,69.55,6,9,91.6,,88.1,30578,"No critic score yet, so player reviews carry the quality rating."
 2384580,DYNASTY WARRIORS: ORIGINS,48.99,69.99,30,paid,52.19,5,9,43.9,84,93.2,30277,
 341940,Hatred,1.49,5.99,75,paid,15.9,2,8,5.3,,84.5,30034,"No critic score yet, so player reviews carry the quality rating."
-47780,Dead Space 2,3.99,19.99,80,paid,26.15,2,9,11.5,87,94.0,30018,
+238010,Deus Ex: Human Revolution - Director's Cut,1.99,19.99,90,paid,43.85,4,9,30.4,91,91.9,30015,
 1476970,IdleOn - The Incremental MMO,,,0,free,95.77,9,8,422.5,,77.1,29904,"No critic score yet, so player reviews carry the quality rating."
 934700,Dead Island 2,4.99,49.99,90,paid,40.21,4,8,29.4,,77.5,29838,"No critic score yet, so player reviews carry the quality rating."
 541570,Sally Face - Episode One,2.99,,0,paid,26.2,2,10,10.9,,97.3,29836,"No critic score yet, so player reviews carry the quality rating."
 1284210,Guild Wars 2,,,0,free,61.43,6,9,66.2,90,88.2,29793,
 1262540,Need for Speed,3.89,29.99,87,paid,31.98,3,7,19.6,,69.1,29766,"No critic score yet, so player reviews carry the quality rating."
-17470,Dead Space (2008),7.99,19.99,60,paid,27.98,3,9,13.2,87,91.9,29262,
+278360,A Story About My Uncle,2.99,14.99,80,paid,14.96,1,9,4.6,73,91.5,29241,
 1966900,20 Minutes Till Dawn,2.99,4.99,40,paid,30.23,3,9,15.2,,90.3,29161,"No critic score yet, so player reviews carry the quality rating."
 2280,DOOM + DOOM II,3.99,9.99,60,paid,33.06,3,10,16.7,,96.6,29154,"No critic score yet, so player reviews carry the quality rating."
 1169040,Necesse,9.74,14.99,35,paid,54.75,5,9,48.0,,92.7,29151,"No critic score yet, so player reviews carry the quality rating."
 50,Half-Life: Opposing Force,0.99,4.99,80,paid,19.66,2,10,6.8,,95.4,29055,"No critic score yet, so player reviews carry the quality rating."
 335240,Transformice,,,0,free,48.34,5,9,38.8,,88.1,28966,"No critic score yet, so player reviews carry the quality rating."
 2138710,Sifu,9.99,39.99,75,paid,32.89,3,9,17.9,81,91.9,28925,
+292000,No More Room in Hell 2,17.99,29.99,40,paid,41.22,4,6,33.7,79,57.1,28642,
 1237320,Sonic Frontiers,9.99,39.99,75,paid,35.66,3,9,21.0,,89.1,28593,"No critic score yet, so player reviews carry the quality rating."
 744900,Dead Frontier 2,,,0,free,29.17,3,7,16.5,,69.8,28452,"No critic score yet, so player reviews carry the quality rating."
 80,Counter-Strike: Condition Zero,1.99,9.99,80,paid,17.67,2,9,6.2,65,91.5,28426,
@@ -189,7 +190,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 729040,Borderlands Game of the Year Enhanced,2.99,29.99,90,paid,37.94,4,8,25.5,,81.0,27918,"No critic score yet, so player reviews carry the quality rating."
 1158160,Coral Island,17.99,29.99,40,paid,76.03,7,9,116.5,,89.0,27708,"No critic score yet, so player reviews carry the quality rating."
 384190,ABZU,4.99,19.99,75,paid,13.86,1,9,4.0,83,92.9,27677,
-34030,Total War: NAPOLEON – Definitive Edition,4.99,19.99,75,paid,52.34,5,9,45.2,81,91.7,27675,
+260230,Valiant Hearts: The Great War / Soldats Inconnus : Mémoires de la Grande Guerre,3.74,14.99,75,paid,20.82,2,10,7.5,,95.6,27624,"No critic score yet, so player reviews carry the quality rating."
 1182900,A Plague Tale: Requiem,14.99,49.99,70,paid,34.9,3,9,20.1,82,90.7,27539,
 1583320,Pro Soccer Online,2.49,4.99,50,paid,63.59,6,8,78.5,,81.8,27539,"No critic score yet, so player reviews carry the quality rating."
 333600,NEKOPARA Vol. 1,3.99,9.99,60,paid,16.4,1,10,5.0,,95.0,27494,"No critic score yet, so player reviews carry the quality rating."
@@ -206,13 +207,11 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1458140,Pacific Drive,9.89,29.99,67,paid,43.28,4,8,32.5,,83.2,26977,"No critic score yet, so player reviews carry the quality rating."
 629820,Maneater,3.99,39.99,90,paid,29.56,3,8,15.5,70,87.3,26956,
 2066020,Soulstone Survivors,7.34,14.99,51,paid,46.0,4,9,33.7,,91.3,26862,"No critic score yet, so player reviews carry the quality rating."
-48190,Assassin’s Creed Brotherhood,4.99,19.99,75,paid,37.62,4,9,23.4,88,88.2,26825,
 609320,FAR: Lone Sails,1.49,14.99,90,paid,15.81,1,9,4.9,80,95.3,26496,
 1466640,Road 96 �️,3.99,19.96,80,paid,23.07,2,9,9.5,79,91.6,26357,
 332800,Five Nights at Freddy's 2,7.99,,0,paid,12.33,1,9,3.4,62,93.7,26233,
 531510,Just Shapes & Beats,11.99,19.99,40,paid,30.64,3,10,14.4,,97.6,26146,"No critic score yet, so player reviews carry the quality rating."
 1240210,There Is No Game: Wrong Dimension,7.79,12.99,40,paid,19.53,2,10,6.7,89,97.7,26132,
-208580,STAR WARS Knights of the Old Republic II - The Sith Lords,4.99,9.99,50,paid,58.66,5,9,55.4,,93.6,26113,"No critic score yet, so player reviews carry the quality rating."
 420290,Blackwake,,,0,free,4.66,1,8,0.8,,80.7,26053,"No critic score yet, so player reviews carry the quality rating."
 1686940,Bopl Battle,4.99,9.99,50,paid,39.92,4,10,23.7,,97.2,25933,"No critic score yet, so player reviews carry the quality rating."
 631510,Devil May Cry HD Collection,9.89,29.99,67,paid,41.72,4,9,27.1,,93.4,25866,"No critic score yet, so player reviews carry the quality rating."
@@ -220,8 +219,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1583230,High On Life,9.99,39.99,75,paid,26.33,2,9,12.0,,89.0,25780,"No critic score yet, so player reviews carry the quality rating."
 1044720,Farthest Frontier,17.49,34.99,50,paid,53.04,5,9,48.9,83,86.0,25594,
 1432860,Sun Haven,6.49,24.99,74,paid,53.56,5,8,52.7,,80.5,25580,"No critic score yet, so player reviews carry the quality rating."
-32440,LEGO Star Wars - The Complete Saga,7.99,19.99,60,paid,32.42,3,9,16.8,77,96.7,25542,
-15100,Assassin's Creed: Director's Cut Edition,4.99,19.99,75,paid,25.12,2,8,12.0,79,80.5,25484,
 410900,Forts,7.49,14.99,50,paid,42.53,4,9,29.7,74,91.9,25454,
 2027330,GoreBox,8.99,,0,paid,36.49,3,8,22.9,,84.4,25447,"No critic score yet, so player reviews carry the quality rating."
 427290,Vampyr,3.99,39.99,90,paid,37.7,4,8,26.1,72,77.5,25390,
@@ -229,10 +226,12 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1496790,Gotham Knights,8.99,59.99,85,paid,33.38,3,7,21.4,,67.3,25306,"No critic score yet, so player reviews carry the quality rating."
 1577120,The Quarry,5.99,59.99,90,paid,23.97,2,8,10.9,,82.0,25281,"No critic score yet, so player reviews carry the quality rating."
 837470,Untitled Goose Game,7.99,19.99,60,paid,19.15,2,9,6.7,79,95.9,25274,
-38400,Fallout: A Post Nuclear Role Playing Game,2.49,9.99,75,paid,37.74,3,9,22.3,89,94.3,25266,
 1227890,Summer Memories,5.99,19.99,70,paid,23.7,2,9,9.7,,92.6,25201,"No critic score yet, so player reviews carry the quality rating."
+221640,Super Hexagon,0.74,2.99,75,paid,17.13,2,10,5.4,88,96.9,25135,
 1388770,Cruelty Squad,1.99,19.99,90,paid,37.43,3,10,21.3,,96.0,25052,"No critic score yet, so player reviews carry the quality rating."
-16900,GROUND BRANCH,23.99,29.99,20,paid,33.32,3,8,19.5,,83.6,25048,"No critic score yet, so player reviews carry the quality rating."
+297000,Heroes of Might & Magic III - HD Edition,3.74,14.99,75,paid,36.69,4,8,24.7,65,79.4,25034,
+274520,Darkwood,1.99,19.99,90,paid,38.84,4,9,23.9,80,94.9,25033,
+285920,TerraTech,4.99,24.99,80,paid,49.91,5,9,40.0,,91.4,25029,"No critic score yet, so player reviews carry the quality rating."
 780310,The Riftbreaker,7.49,29.99,75,paid,57.43,5,9,56.1,83,90.3,24980,
 979690,The Ascent,29.99,,0,paid,29.4,3,7,16.6,,73.6,24980,"No critic score yet, so player reviews carry the quality rating."
 2828860,The Forever Winter,14.99,29.99,50,paid,44.7,4,7,38.1,,68.2,24972,"No critic score yet, so player reviews carry the quality rating."
@@ -251,30 +250,34 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 332950,Dark Deception,,,0,free,23.7,2,9,10.1,,88.3,24368,"No critic score yet, so player reviews carry the quality rating."
 690830,Foundation,20.99,34.99,40,paid,59.98,6,9,64.4,84,86.7,24285,
 1929610,Demonologist,7.99,19.99,60,paid,36.44,3,9,22.7,,85.2,24251,"No critic score yet, so player reviews carry the quality rating."
+302670,Call to Arms,3.74,14.99,75,paid,33.83,3,8,20.8,,79.3,24164,"No critic score yet, so player reviews carry the quality rating."
 2072450,Like a Dragon: Infinite Wealth,13.99,69.99,80,paid,68.93,6,9,86.6,89,90.5,24117,
 681280,Descenders,6.24,24.99,75,paid,40.33,4,9,25.9,78,94.4,24104,
+239160,Thief,2.99,19.99,85,paid,27.91,3,7,15.1,70,74.6,24051,
 2080690,Sunkenland,13.99,19.99,30,paid,57.38,6,8,61.9,,80.4,24003,"No critic score yet, so player reviews carry the quality rating."
 1082430,Before Your Eyes,0.99,9.99,90,paid,10.84,1,10,2.5,,97.9,23996,"No critic score yet, so player reviews carry the quality rating."
 450540,"Hot Dogs, Horseshoes & Hand Grenades",19.99,,0,paid,41.87,4,10,26.1,,96.9,23957,"No critic score yet, so player reviews carry the quality rating."
 563560,Alien Swarm: Reactive Drop,,,0,free,23.24,2,9,9.1,,94.9,23827,"No critic score yet, so player reviews carry the quality rating."
 1761390,Hatsune Miku: Project DIVA Mega Mix+,15.75,39.39,60,paid,40.62,4,9,25.2,,94.8,23796,"No critic score yet, so player reviews carry the quality rating."
+246900,Viscera Cleanup Detail,3.89,12.99,70,paid,24.45,2,9,10.2,,92.2,23770,"No critic score yet, so player reviews carry the quality rating."
 2239150,Thronefall,6.49,12.99,50,paid,33.9,3,10,17.6,,96.1,23753,"No critic score yet, so player reviews carry the quality rating."
 1433140,The Texas Chain Saw Massacre,3.74,14.99,75,paid,43.64,4,7,36.6,,66.3,23731,"No critic score yet, so player reviews carry the quality rating."
 350080,Wolfenstein: The Old Blood,4.99,19.99,75,paid,23.16,2,9,9.7,76,90.3,23713,
 359870,FINAL FANTASY X/X-2 HD Remaster,11.99,29.99,60,paid,45.32,4,9,34.1,,87.8,23702,"No critic score yet, so player reviews carry the quality rating."
 1985810,Call of Duty: Black Ops Cold War,14.99,59.99,75,paid,24.05,2,8,11.2,,79.4,23679,"No critic score yet, so player reviews carry the quality rating."
+250600,The Plan,,,0,free,1.89,1,9,0.2,,92.3,23669,"No critic score yet, so player reviews carry the quality rating."
 1022450,War Selection,,,0,free,65.42,6,9,81.1,,85.1,23648,"No critic score yet, so player reviews carry the quality rating."
 300,Day of Defeat: Source,1.99,9.99,80,paid,28.32,3,9,13.6,80,91.8,23645,
 788100,Neon Abyss,4.99,19.99,75,paid,36.16,3,9,22.2,,85.9,23630,"No critic score yet, so player reviews carry the quality rating."
 955900,Amazing Cultivation Simulator,15.49,24.99,38,paid,70.29,7,9,97.7,,85.6,23625,"No critic score yet, so player reviews carry the quality rating."
 1934680,Age of Mythology: Retold,14.99,29.99,50,paid,57.96,5,9,57.3,83,90.5,23585,
+303210,The Beginner's Guide,4.99,9.99,50,paid,8.25,1,9,1.8,,88.3,23578,"No critic score yet, so player reviews carry the quality rating."
 1230140,ATRI -My Dear Moments-,8.39,20.99,60,paid,26.47,2,10,11.0,,98.4,23551,"No critic score yet, so player reviews carry the quality rating."
 882100,XCOM: Chimera Squad,2.99,9.99,70,paid,34.18,3,7,22.2,,71.2,23485,"No critic score yet, so player reviews carry the quality rating."
 330020,Children of Morta,3.29,21.99,85,paid,26.57,2,9,12.5,82,88.4,23430,
 567640,Danganronpa V3: Killing Harmony,11.99,39.99,70,paid,49.05,5,8,42.6,80,82.8,23409,
 2784470,9 Kings,8.99,19.99,55,paid,43.92,4,9,30.3,,92.4,23366,"No critic score yet, so player reviews carry the quality rating."
 323850,Move or Die,3.74,14.99,75,paid,10.79,1,9,2.7,80,89.2,23308,
-212500,The Lord of the Rings Online,,,0,free,42.47,4,8,31.8,,81.5,23283,"No critic score yet, so player reviews carry the quality rating."
 858820,Tribes of Midgard,4.99,19.99,75,paid,35.43,3,8,23.2,,76.4,23275,"No critic score yet, so player reviews carry the quality rating."
 1669000,Age of Wonders 4,19.99,49.99,60,paid,55.35,5,8,56.7,,80.8,23260,"No critic score yet, so player reviews carry the quality rating."
 997010,Police Simulator: Patrol Officers,2.99,29.99,90,paid,32.82,3,7,20.3,,74.4,23120,"No critic score yet, so player reviews carry the quality rating."
@@ -290,7 +293,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1055540,A Short Hike,4.39,7.99,45,paid,14.51,1,10,4.1,82,99.1,22751,
 2707900,NIGHT-RUNNERS PROLOGUE,,,0,free,20.28,2,9,7.2,,95.0,22641,"No critic score yet, so player reviews carry the quality rating."
 1096530,Solasta: Crown of the Magister,7.49,29.99,75,paid,50.49,5,9,43.3,,86.7,22589,"No critic score yet, so player reviews carry the quality rating."
-20510,S.T.A.L.K.E.R.: Clear Sky,19.99,,0,paid,27.18,3,8,13.4,75,85.3,22571,
 329050,Devil May Cry 4 Special Edition,7.49,24.99,70,paid,30.8,3,9,16.3,,87.1,22562,"No critic score yet, so player reviews carry the quality rating."
 2646460,Soulmask,17.99,29.99,40,paid,61.52,6,8,75.9,,77.0,22496,"No critic score yet, so player reviews carry the quality rating."
 1637320,Dome Keeper,1.79,17.99,90,paid,33.86,3,9,18.4,,92.4,22491,"No critic score yet, so player reviews carry the quality rating."
@@ -306,56 +308,53 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 731490,Crash Bandicoot N. Sane Trilogy,15.99,39.99,60,paid,29.13,3,9,14.0,,92.0,22354,"No critic score yet, so player reviews carry the quality rating."
 527430,"Warhammer 40,000: Inquisitor - Martyr",4.99,49.99,90,paid,44.15,4,7,36.4,67,76.0,22327,
 323470,DRAGON BALL XENOVERSE,3.99,39.99,90,paid,34.37,3,9,19.4,,89.9,22304,"No critic score yet, so player reviews carry the quality rating."
-33930,Arma 2: Operation Arrowhead,3.99,19.99,80,paid,34.15,3,9,19.4,73,92.4,22253,Playtime is based on only a few players.
 894020,Death's Door,3.99,19.99,80,paid,34.01,3,9,18.7,85,93.1,22249,
 2990,FlatOut 2,1.99,9.99,80,paid,27.5,3,9,12.6,76,95.9,22244,
-22300,Fallout 3,2.49,9.99,75,paid,22.2,2,8,9.4,91,81.5,22195,
+236110,Dungeon Defenders II,,,0,free,52.38,5,8,51.6,,77.2,22184,"No critic score yet, so player reviews carry the quality rating."
 673950,Farm Together,4.99,19.99,75,paid,49.88,5,9,38.6,,94.1,22122,"No critic score yet, so player reviews carry the quality rating."
 447820,Day of Infamy,1.49,14.99,90,paid,26.48,3,8,13.1,77,82.1,22084,Playtime is based on only a few players.
-35720,Trine 2: Complete Story,1.99,19.99,90,paid,26.98,2,9,12.1,84,95.3,22064,
 606880,GreedFall,3.49,34.99,90,paid,38.02,4,8,26.8,72,76.0,22064,
-24200,DC Universe Online,,,0,free,37.2,4,8,25.0,72,80.6,22016,
 1089090,ONE PIECE: PIRATE WARRIORS 4,7.99,39.99,80,paid,38.07,4,9,23.9,75,91.6,21993,
 418530,Spelunky 2,6.99,19.99,65,paid,70.13,6,9,87.5,91,92.8,21989,
 1887840,Another Crab's Treasure,11.99,29.99,60,paid,37.9,3,9,22.7,,92.5,21983,"No critic score yet, so player reviews carry the quality rating."
+283640,Salt and Sanctuary,4.49,17.99,75,paid,35.06,3,9,20.4,84,89.4,21931,
 667970,VTOL VR,19.49,29.99,35,paid,41.61,4,10,25.4,,98.0,21884,"No critic score yet, so player reviews carry the quality rating."
 425580,The Room Two,0.99,4.99,80,paid,14.1,1,10,3.8,,97.5,21824,"No critic score yet, so player reviews carry the quality rating."
 394690,Tower Unite,9.99,19.99,50,paid,57.47,5,9,55.7,,89.7,21810,"No critic score yet, so player reviews carry the quality rating."
 429050,Feed and Grow: Fish,14.99,,0,paid,25.57,3,8,12.5,,78.2,21790,"No critic score yet, so player reviews carry the quality rating."
 2334730,Death Must Die,6.29,6.99,10,paid,39.95,4,9,25.8,,90.1,21775,"No critic score yet, so player reviews carry the quality rating."
 2114740,Blasphemous 2,7.49,29.99,75,paid,44.12,4,9,31.7,83,90.7,21765,
-10680,Aliens vs. Predator,2.99,14.99,80,paid,21.05,2,9,8.3,68,91.4,21709,
+235600,Tom Clancy’s Splinter Cell Blacklist,4.99,19.99,75,paid,23.71,2,8,10.9,,78.6,21720,"No critic score yet, so player reviews carry the quality rating."
 1291340,Townscaper,2.09,5.99,65,paid,13.38,1,10,3.6,,95.3,21650,"No critic score yet, so player reviews carry the quality rating."
 630,Alien Swarm,,,0,free,14.14,1,9,4.1,77,94.8,21634,
 866800,The Walking Dead: The Final Season,3.99,19.99,80,paid,26.53,2,9,11.9,77,95.1,21543,
 1222690,Dragon Age Inquisition,7.99,39.99,80,paid,59.85,6,8,70.5,85,75.7,21491,
 1029780,Going Medieval,22.49,29.99,25,paid,65.82,6,9,80.8,76,89.1,21461,
-210970,The Witness,9.99,39.99,75,paid,37.07,4,8,23.6,87,84.4,21428,
-9900,Star Trek Online,,,0,free,68.11,7,8,99.9,66,79.1,21370,
+235540,Warhammer: End Times - Vermintide,2.99,29.99,90,paid,20.55,2,8,8.4,79,80.0,21453,
+1789480,Marauders,29.99,,0,paid,51.74,5,7,52.7,,67.1,21449,"No critic score yet, so player reviews carry the quality rating."
 1746030,Murders on the Yangtze River,8.99,14.99,40,paid,32.19,3,10,15.9,,97.0,21290,"No critic score yet, so player reviews carry the quality rating."
 130,Half-Life: Blue Shift,0.99,4.99,80,paid,13.59,1,9,3.9,71,92.6,21286,
 2248760,Car For Sale Simulator,11.04,16.99,35,paid,24.78,2,8,11.8,,78.5,21218,"No critic score yet, so player reviews carry the quality rating."
 1475810,Ghostwire: Tokyo,14.99,59.99,75,paid,37.84,4,8,25.2,77,82.9,21214,
-40970,Stronghold Crusader HD (2012),1.99,9.99,80,paid,49.79,5,9,38.5,78,97.5,21122,
 445980,Wizard of Legend,4.79,15.99,70,paid,24.99,2,9,11.1,79,90.5,21074,
 682990,Drug Dealer Simulator,1.79,19.99,91,paid,38.85,4,8,26.7,59,86.1,21049,
 1533420,Neon White,9.99,24.99,60,paid,35.29,3,10,19.0,89,97.9,20897,
-201870,Assassin's Creed Revelations,5.99,19.99,70,paid,33.15,3,8,19.3,80,84.2,20877,
-40700,Machinarium,4.99,19.99,75,paid,17.22,2,9,5.5,85,95.3,20861,
 1520370,Mon Bazou,9.59,15.99,40,paid,48.96,4,10,35.7,,97.1,20858,"No critic score yet, so player reviews carry the quality rating."
 1343370,Old School RuneScape,,,0,free,41.81,4,8,30.4,,82.8,20855,"No critic score yet, so player reviews carry the quality rating."
-42960,Victoria II,4.99,19.99,75,paid,24.77,2,9,11.1,75,88.3,20835,
 557600,Gorogoa,3.74,14.99,75,paid,9.94,1,9,2.2,84,97.5,20827,
 388410,Darksiders II Deathinitive Edition,4.49,29.99,85,paid,38.95,4,8,27.4,,78.7,20806,"No critic score yet, so player reviews carry the quality rating."
 736590,Operation: Harsh Doorstop,,,0,free,18.32,2,8,7.0,,77.6,20806,"No critic score yet, so player reviews carry the quality rating."
 2677660,Indiana Jones and the Great Circle,41.99,69.99,40,paid,45.91,4,9,34.3,87,90.1,20780,
 990630,The Last Campfire,1.49,14.99,90,paid,19.38,2,9,6.7,80,97.5,20763,
 2427700,Backpack Battles,11.99,14.99,20,paid,49.29,5,9,39.0,,91.2,20739,"No critic score yet, so player reviews carry the quality rating."
+265550,Dead Rising 3 Apocalypse Edition,5.99,29.99,80,paid,30.96,3,8,17.9,,77.0,20658,"No critic score yet, so player reviews carry the quality rating."
 1178490,港詭實錄ParanormalHK,6.49,12.99,50,paid,14.96,1,9,4.6,,89.3,20574,"No critic score yet, so player reviews carry the quality rating."
 760060,Mutant Year Zero: Road to Eden,10.49,34.99,70,paid,38.17,4,9,24.2,78,90.2,20571,
 1592190,BONELAB,31.99,39.99,20,paid,33.74,3,8,20.1,,82.4,20522,"No critic score yet, so player reviews carry the quality rating."
 372000,Tree of Savior (English Ver.),,,0,free,55.7,6,6,63.9,,63.9,20497,"No critic score yet, so player reviews carry the quality rating."
+225260,Brutal Legend,3.74,14.99,75,paid,27.1,2,9,12.5,80,93.2,20483,
 337340,Finding Paradise,1.99,9.99,80,paid,16.96,2,9,5.3,81,97.8,20398,
+269950,X-Plane 11,9.89,29.99,67,paid,45.55,4,9,32.4,,93.0,20340,"No critic score yet, so player reviews carry the quality rating."
 481510,Night in the Woods,9.99,19.99,50,paid,30.68,3,9,15.1,88,94.8,20319,
 1999360,Placid Plastic Duck Simulator,0.99,1.99,50,paid,24.68,2,10,9.8,,97.6,20281,"No critic score yet, so player reviews carry the quality rating."
 1307550,Craftopia,14.99,24.99,40,paid,46.74,5,8,40.6,,75.9,20262,"No critic score yet, so player reviews carry the quality rating."
@@ -365,12 +364,17 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1241510,The Test,1.19,1.99,40,paid,4.57,1,10,0.6,,96.7,20111,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 560130,Pillars of Eternity II: Deadfire,4.99,19.99,75,paid,64.63,6,9,75.6,88,88.0,20096,
 670290,Real Pool 3D - Poolians,,,0,free,22.22,2,8,9.9,,75.8,20026,"No critic score yet, so player reviews carry the quality rating."
+292120,FINAL FANTASY XIII,6.39,15.99,60,paid,50.42,5,7,48.2,,75.0,20015,"No critic score yet, so player reviews carry the quality rating."
 2780980,LOCKDOWN Protocol,5.99,9.99,40,paid,36.51,3,9,22.6,,86.0,19985,"No critic score yet, so player reviews carry the quality rating."
 698670,Scorn,3.99,39.99,90,paid,17.32,2,8,6.4,,76.7,19889,"No critic score yet, so player reviews carry the quality rating."
 339340,Resident Evil 0,4.99,19.99,75,paid,27.32,3,8,13.9,,80.0,19877,"No critic score yet, so player reviews carry the quality rating."
+262410,World of Guns: Gun Disassembly,,,0,free,20.89,2,8,8.4,,83.9,19869,"No critic score yet, so player reviews carry the quality rating."
+233270,Far Cry 3 - Blood Dragon,3.74,14.99,75,paid,20.46,2,9,8.0,81,87.4,19867,
 559650,Witch It,2.99,19.99,85,paid,22.28,2,9,9.0,,88.8,19862,"No critic score yet, so player reviews carry the quality rating."
 503560,911 Operator,1.49,14.99,90,paid,16.55,2,8,5.6,68,88.5,19850,
+242680,Nuclear Throne,5.99,11.99,50,paid,48.3,4,9,35.8,89,96.0,19818,
 1016920,Unrailed!,2.99,19.99,85,paid,17.32,2,9,5.8,77,93.1,19802,
+251060,Wargame: Red Dragon,4.49,29.99,85,paid,42.95,4,9,30.9,78,88.6,19765,
 985890,Streets of Rage 4,4.99,24.99,80,paid,18.87,2,9,6.6,84,92.4,19764,
 1672970,Minecraft Dungeons,9.99,19.99,50,paid,40.78,4,9,26.8,,90.3,19743,"No critic score yet, so player reviews carry the quality rating."
 641320,Cooking Simulator,4.99,19.99,75,paid,21.22,2,8,8.9,64,84.7,19722,
@@ -379,10 +383,8 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 368070,Sniper Ghost Warrior 3,1.99,19.99,90,paid,33.18,3,7,21.2,,66.9,19679,"No critic score yet, so player reviews carry the quality rating."
 669330,Mechabellum,7.49,14.99,50,paid,60.32,6,8,67.4,,83.6,19677,"No critic score yet, so player reviews carry the quality rating."
 1012880,60 Seconds! Reatomized,4.99,9.99,50,paid,18.98,2,9,6.5,,94.4,19660,"No critic score yet, so player reviews carry the quality rating."
-201790,Orcs Must Die! 2,3.74,14.99,75,paid,32.76,3,9,17.6,83,92.2,19640,
 1490890,Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles,19.99,39.99,50,paid,28.67,3,9,14.3,,87.1,19621,"No critic score yet, so player reviews carry the quality rating."
 330830,Tales from the Borderlands,9.99,19.99,50,paid,27.19,2,9,12.1,,94.3,19597,"No critic score yet, so player reviews carry the quality rating."
-21090,F.E.A.R.,1.99,9.99,80,paid,23.44,2,9,9.5,88,93.7,19588,
 962730,Skater XL - The Ultimate Skateboarding Game,29.99,39.99,25,paid,39.15,4,8,27.3,56,85.8,19568,Playtime is based on only a few players.
 626690,Sword Art Online: Fatal Bullet,4.99,19.99,75,paid,41.52,4,8,31.9,61,78.9,19498,Playtime is based on only a few players.
 1238820,Battlefield 3,1.99,39.99,95,paid,16.75,2,8,6.1,89,72.1,19461,
@@ -393,9 +395,11 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 3830,Psychonauts,2.49,9.99,75,paid,33.19,3,9,17.5,87,94.9,19354,
 1629520,A Little to the Left,5.99,14.99,60,paid,21.48,2,9,8.5,75,91.6,19232,
 1543030,Sword and Fairy 7,11.99,29.99,60,paid,43.39,4,7,35.5,,72.3,19216,"No critic score yet, so player reviews carry the quality rating."
+257850,Hyper Light Drifter,4.99,19.99,75,paid,26.88,2,9,12.2,84,92.9,19204,
+289130,ENDLESS Legend,7.49,29.99,75,paid,49.17,5,8,42.5,82,83.5,19087,
+236090,Dust: An Elysian Tail,2.99,14.99,80,paid,33.75,3,10,17.7,,95.1,19083,"No critic score yet, so player reviews carry the quality rating."
 774861,Project Winter,4.49,9.99,55,paid,56.06,5,8,57.4,,82.4,19078,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 2365810,Pseudoregalia,4.19,5.99,30,paid,22.5,2,10,8.4,,96.8,19061,"No critic score yet, so player reviews carry the quality rating."
-65800,Dungeon Defenders,2.99,14.99,80,paid,71.95,7,9,96.4,81,93.1,19012,
 462780,Darksiders Warmastered Edition,2.99,19.99,85,paid,37.3,3,9,23.1,,88.1,18984,"No critic score yet, so player reviews carry the quality rating."
 463530,Empires of the Undergrowth,7.49,29.99,75,paid,56.02,5,9,49.4,,94.4,18967,"No critic score yet, so player reviews carry the quality rating."
 1341290,We Were Here Forever,7.19,17.99,60,paid,26.84,2,9,12.3,,90.5,18949,"No critic score yet, so player reviews carry the quality rating."
@@ -405,11 +409,11 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 2772750,Age of History 3,4.99,9.99,50,paid,44.23,4,9,33.4,,85.0,18895,"No critic score yet, so player reviews carry the quality rating."
 2725260,ENDER MAGNOLIA: Bloom in the Mist,13.74,24.99,45,paid,39.29,4,10,23.5,,95.3,18866,"No critic score yet, so player reviews carry the quality rating."
 1238000,Mass Effect: Andromeda Deluxe Edition,3.99,39.99,90,paid,54.72,5,7,58.6,72,73.7,18859,
-71250,Sonic Adventure DX,3.99,7.99,50,paid,30.0,3,9,14.8,,91.7,18858,"No critic score yet, so player reviews carry the quality rating."
+241600,Rogue Legacy,1.49,14.99,90,paid,33.81,3,9,18.6,85,92.3,18853,
 1262240,Plants vs. Zombies: Battle for Neighborville,8.99,29.99,70,paid,28.93,3,7,16.2,77,70.8,18847,
-19900,Far Cry 2,2.99,9.99,70,paid,24.74,2,8,11.9,85,75.6,18823,
+301640,Zombie Army Trilogy,17.99,44.99,60,paid,23.98,2,8,10.8,72,85.6,18823,
+228200,Company of Heroes,2.99,14.99,80,paid,55.56,5,9,48.8,93,94.2,18804,
 954740,Terminator: Resistance,7.99,39.99,80,paid,35.33,3,9,20.1,,91.6,18801,"No critic score yet, so player reviews carry the quality rating."
-34870,Sniper: Ghost Warrior 2,0.99,9.99,90,paid,16.26,2,7,5.9,52,75.8,18789,
 493900,Dungeons 3,5.99,29.99,80,paid,39.38,4,9,25.0,75,94.1,18731,
 605740,"Flashing Lights - Police, Firefighting, Emergency Services (EMS) Simulator",2.99,24.99,88,paid,29.54,3,8,16.1,,79.5,18724,"No critic score yet, so player reviews carry the quality rating."
 1465460,Infection Free Zone,17.49,24.99,30,paid,41.82,4,8,31.0,,80.7,18690,"No critic score yet, so player reviews carry the quality rating."
@@ -420,12 +424,12 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 397950,Clustertruck,2.99,14.99,80,paid,17.84,2,9,6.1,76,93.5,18580,
 738520,Breathedge,2.49,24.99,90,paid,31.47,3,8,18.2,71,80.9,18503,
 368340,CrossCode,3.99,19.99,80,paid,61.16,6,9,63.2,86,92.4,18485,
+232430,Gone Home,2.99,14.99,80,paid,9.72,1,8,2.5,86,77.1,18462,
 544920,Darwin Project,,,0,free,17.44,2,8,6.4,74,81.7,18455,
 1275670,Outcore: Desktop Adventure,,,0,free,15.44,1,10,4.4,,97.4,18418,"No critic score yet, so player reviews carry the quality rating."
 707010,Will To Live Online,,,0,free,68.4,7,7,105.8,,69.3,18410,"No critic score yet, so player reviews carry the quality rating."
 918570,Century: Age of Ashes,,,0,free,21.97,2,7,9.8,,74.3,18390,"No critic score yet, so player reviews carry the quality rating."
 1361320,The Room 4: Old Sins,2.24,8.99,75,paid,17.26,2,10,5.3,,98.5,18388,"No critic score yet, so player reviews carry the quality rating."
-65540,Gothic 1 Classic,4.99,19.99,75,paid,50.38,5,9,41.3,81,92.6,18356,
 1382330,Persona 5 Strikers,17.99,59.99,70,paid,46.06,4,8,36.5,76,86.6,18340,
 2005010,"Warhammer 40,000: Boltgun",6.59,21.99,70,paid,24.65,2,9,10.9,75,89.5,18308,
 311340,METAL GEAR SOLID V: GROUND ZEROES,17.99,29.99,40,paid,16.75,2,8,5.8,80,84.8,18294,
@@ -438,53 +442,60 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 371970,Barony,9.99,19.99,50,paid,40.87,4,9,26.8,,90.7,18173,"No critic score yet, so player reviews carry the quality rating."
 1895880,Ratchet & Clank: Rift Apart,19.79,59.99,67,paid,35.23,3,9,20.1,,90.7,18153,"No critic score yet, so player reviews carry the quality rating."
 405640,Pony Island,0.74,4.99,85,paid,13.51,1,9,3.7,86,94.9,18152,
+228280,Baldur's Gate: Enhanced Edition,3.99,19.99,80,paid,57.56,5,9,55.9,78,92.4,18088,
 1928980,Nightingale,7.49,29.99,75,paid,29.61,3,7,17.2,,66.0,18079,"No critic score yet, so player reviews carry the quality rating."
+293760,Automation - The Car Company Tycoon Game,22.49,29.99,25,paid,46.18,4,9,33.0,,93.8,18047,"No critic score yet, so player reviews carry the quality rating."
 1258080,Shop Titans,,,0,free,80.41,8,8,167.4,,77.7,18003,"No critic score yet, so player reviews carry the quality rating."
 1766740,Choo-Choo Charles,1.99,19.99,90,paid,12.03,1,9,3.1,,90.7,17994,"No critic score yet, so player reviews carry the quality rating."
 1372110,JoJo's Bizarre Adventure: All-Star Battle R,9.99,49.99,80,paid,24.8,2,9,10.6,,90.9,17969,"No critic score yet, so player reviews carry the quality rating."
-39510,Gothic II: Gold Edition,4.99,19.99,75,paid,64.72,6,9,72.7,79,93.9,17961,
-212480,Sonic & All-Stars Racing Transformed Collection,4.99,19.99,75,paid,21.37,2,9,8.0,,93.3,17876,"No critic score yet, so player reviews carry the quality rating."
 858810,Dawn of Man,12.49,24.99,50,paid,47.73,4,9,38.4,,86.8,17861,"No critic score yet, so player reviews carry the quality rating."
 1880330,Sanfu,6.59,10.99,40,paid,15.0,1,8,4.8,,82.8,17859,"No critic score yet, so player reviews carry the quality rating."
 1113120,IXION,9.79,34.99,72,paid,40.98,4,8,30.3,,78.8,17850,"No critic score yet, so player reviews carry the quality rating."
 1715130,Crysis Remastered,10.49,29.99,65,paid,21.15,2,8,9.0,,77.4,17841,"No critic score yet, so player reviews carry the quality rating."
 986130,Shadows of Doubt,12.49,24.99,50,paid,38.33,4,8,25.8,,82.1,17829,"No critic score yet, so player reviews carry the quality rating."
+257420,Serious Sam 4,7.99,39.99,80,paid,28.23,3,8,14.7,68,83.3,17820,
 385800,NEKOPARA Vol. 0,1.19,2.99,60,paid,8.15,1,9,1.6,,93.7,17812,"No critic score yet, so player reviews carry the quality rating."
 961200,Predecessor,,,0,free,55.17,6,7,60.4,,71.4,17789,"No critic score yet, so player reviews carry the quality rating."
-219890,Antichamber,4.99,19.99,75,paid,20.85,2,9,7.7,82,95.1,17782,
 865360,We Were Here Together,4.93,12.99,62,paid,19.15,2,8,7.4,77,81.7,17763,
 1296610,Peglin,11.99,19.99,40,paid,45.22,4,8,35.4,,83.7,17717,"No critic score yet, so player reviews carry the quality rating."
+246420,Kingdom Rush  - Tower Defense,6.49,9.99,35,paid,25.81,2,10,10.7,,97.2,17659,"No critic score yet, so player reviews carry the quality rating."
 1954200,Kena: Bridge of Spirits,11.99,39.99,70,paid,30.91,3,9,15.9,83,92.0,17638,
 1371580,Myth of Empires,7.49,29.99,75,paid,88.4,9,7,281.7,,67.6,17628,"No critic score yet, so player reviews carry the quality rating."
 1971650,OCTOPATH TRAVELER II,23.99,59.99,60,paid,63.31,6,9,66.9,,93.0,17609,"No critic score yet, so player reviews carry the quality rating."
 488860,MADNESS: Project Nexus,19.99,24.99,20,paid,41.15,4,10,25.1,,97.2,17596,"No critic score yet, so player reviews carry the quality rating."
-38410,Fallout 2: A Post Nuclear Role Playing Game,2.49,9.99,75,paid,51.55,5,9,42.3,86,93.9,17515,
 1302240,Labyrinthine,4.99,9.99,50,paid,20.27,2,8,8.0,,84.3,17491,"No critic score yet, so player reviews carry the quality rating."
 424280,Iron Snout,,,0,free,16.18,1,10,4.8,,97.7,17482,"No critic score yet, so player reviews carry the quality rating."
 406150,Refunct,0.74,2.99,75,paid,12.45,1,10,3.2,,95.8,17469,"No critic score yet, so player reviews carry the quality rating."
+233290,Murdered: Soul Suspect,1.99,19.99,90,paid,21.49,2,8,9.1,59,85.9,17430,
 973760,Thronebreaker: The Witcher Tales,3.99,19.99,80,paid,46.75,4,9,35.9,85,89.8,17383,
 921570,OCTOPATH TRAVELER,17.99,59.99,70,paid,53.5,5,8,50.5,80,85.4,17297,
 1556790,Isonzo,5.99,29.99,80,paid,34.84,3,8,21.6,73,83.0,17282,
 6000,STAR WARS Republic Commando,2.99,9.99,70,paid,23.61,2,9,9.6,78,95.6,17206,
 341800,Keep Talking and Nobody Explodes,4.94,14.99,67,paid,15.7,1,9,4.8,71,97.3,17157,
 980610,Quaver,,,0,free,38.09,3,9,23.1,,91.6,17124,"No critic score yet, so player reviews carry the quality rating."
-45760,Ultra Street Fighter IV,3.89,29.99,87,paid,24.66,2,9,10.7,82,90.5,17060,
+248390,Craft The World,2.84,18.99,85,paid,51.95,5,9,45.2,,88.4,17113,"No critic score yet, so player reviews carry the quality rating."
+250400,How to Survive,3.74,14.99,75,paid,20.57,2,8,8.6,60,82.7,17105,
 1061910,Metal: Hellsinger,8.99,29.99,70,paid,19.94,2,10,6.9,,95.8,17055,"No critic score yet, so player reviews carry the quality rating."
 388090,Five Nights at Freddy's 4,7.99,,0,paid,7.89,1,8,1.7,51,92.9,17022,
+250760,Shovel Knight: Treasure Trove,27.99,39.99,30,paid,41.99,4,9,27.4,85,95.5,16924,
+233720,Surgeon Simulator,0.99,9.99,90,paid,7.97,1,8,1.8,71,81.9,16915,
 2103140,Magicraft,11.19,15.99,30,paid,51.03,5,9,41.1,,92.8,16903,"No critic score yet, so player reviews carry the quality rating."
 936790,Life is Strange: True Colors,17.99,59.99,70,paid,28.93,3,9,14.3,,88.8,16900,"No critic score yet, so player reviews carry the quality rating."
 1515210,The Past Within,3.29,5.99,45,paid,12.67,1,9,3.3,,94.6,16877,"No critic score yet, so player reviews carry the quality rating."
 2113850,Spirit City: Lofi Sessions,4.79,11.99,60,paid,76.23,7,9,107.3,80,97.6,16838,
+248570,Toribash,,,0,free,20.4,2,9,7.8,,88.3,16832,"No critic score yet, so player reviews carry the quality rating."
 1046030,ISLANDERS,1.24,4.99,75,paid,14.9,1,9,4.4,82,94.4,16787,Playtime is based on only a few players.
+287980,Mini Metro,7.99,9.99,20,paid,26.45,2,9,11.7,77,96.0,16777,
+270150,RUNNING WITH RIFLES,3.74,14.99,75,paid,36.52,3,9,22.6,78,87.8,16775,
 448510,Overcooked,1.69,16.99,90,paid,19.64,2,9,7.3,81,89.6,16763,
 991780,Notes of Soul,5.99,29.99,80,paid,71.01,7,7,116.2,,73.2,16710,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+239350,Spelunky,3.74,14.99,75,paid,39.04,4,9,24.2,90,92.2,16679,
 314650,SpaceEngine,29.99,,0,paid,25.02,2,10,10.2,,96.2,16675,"No critic score yet, so player reviews carry the quality rating."
 610370,Desperados III,9.99,39.99,75,paid,47.35,4,9,34.4,86,96.5,16653,
+288470,Fable Anniversary,10.49,34.99,70,paid,31.42,3,9,17.1,,86.0,16641,"No critic score yet, so player reviews carry the quality rating."
 977880,Eastward,12.49,24.99,50,paid,37.28,4,8,24.1,82,83.9,16629,
 1233570,Mirror's Edge Catalyst,0.99,19.99,95,paid,23.62,2,8,10.9,74,79.6,16577,
-17460,Mass Effect (2007),5.99,29.99,80,paid,47.02,4,9,34.7,89,93.6,16576,Playtime is based on only a few players.
 343780,Cat Goes Fishing,4.89,6.99,30,paid,27.72,3,9,12.5,,94.2,16568,"No critic score yet, so player reviews carry the quality rating."
-21000,LEGO Batman: The Videogame,2.99,19.99,85,paid,28.32,3,9,13.9,80,89.5,16553,
 355180,Codename CURE,,,0,free,13.31,1,8,3.9,,84.8,16538,"No critic score yet, so player reviews carry the quality rating."
 437920,Tricky Towers,4.94,14.99,67,paid,23.07,2,9,9.6,80,90.2,16511,
 1548850,Six Days in Fallujah,23.99,39.99,40,paid,19.77,2,8,8.0,,79.0,16505,"No critic score yet, so player reviews carry the quality rating."
@@ -494,11 +505,14 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 706990,BLOCKPOST LEGACY,,,0,free,18.22,2,7,7.1,,74.7,16433,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 451340,Gold Mining Simulator,2.59,19.99,87,paid,54.32,5,7,57.9,,72.5,16414,"No critic score yet, so player reviews carry the quality rating."
 1063660,Bendy and the Dark Revival,5.99,19.99,70,paid,21.73,2,9,8.4,,91.9,16367,"No critic score yet, so player reviews carry the quality rating."
+264200,One Finger Death Punch,1.24,4.99,75,paid,16.6,1,10,5.0,,97.9,16344,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1850740,Ghost Watchers,7.49,14.99,50,paid,31.11,3,9,16.8,,85.8,16332,"No critic score yet, so player reviews carry the quality rating."
 391460,WARMODE,,,0,free,15.9,2,6,5.9,,62.0,16300,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 313340,Mountain,0.79,0.99,20,paid,43.13,4,9,30.7,,88.1,16292,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+224760,FEZ,4.99,9.99,50,paid,24.51,2,9,10.3,91,92.6,16271,
 1267910,Melvor Idle,3.99,9.99,60,paid,94.21,9,9,256.1,,90.0,16265,"No critic score yet, so player reviews carry the quality rating."
 617670,Zup! S,0.69,1.99,65,paid,9.33,1,10,2.0,,96.8,16214,"No critic score yet, so player reviews carry the quality rating."
+298630,The Escapists,3.59,17.99,80,paid,18.25,2,9,6.5,71,90.2,16210,
 333420,Cossacks 3,6.79,19.99,66,paid,39.17,4,8,26.9,,82.3,16196,"No critic score yet, so player reviews carry the quality rating."
 6860,Hitman: Blood Money,0.99,9.99,90,paid,26.3,2,9,11.7,82,94.0,16180,
 361280,Turmoil,4.54,12.99,65,paid,25.36,2,9,11.2,73,93.0,16170,
@@ -510,9 +524,9 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1066890,Automobilista 2,19.99,39.99,50,paid,53.69,5,9,46.5,,91.7,16106,"No critic score yet, so player reviews carry the quality rating."
 850190,Goat Simulator 3,8.99,29.99,70,paid,37.73,3,10,21.1,,97.8,16030,"No critic score yet, so player reviews carry the quality rating."
 784080,MechWarrior 5: Mercenaries,7.49,29.99,75,paid,72.47,7,8,111.4,73,84.8,16005,
+237990,The Banner Saga,24.99,,0,paid,29.49,3,9,15.0,80,89.0,15973,
 1318690,shapez,0.99,9.99,90,paid,37.23,3,10,21.1,,95.9,15966,"No critic score yet, so player reviews carry the quality rating."
-35700,Trine Enchanted Edition,1.49,14.99,90,paid,19.25,2,9,6.8,80,95.6,15960,
-12140,Max Payne,3.49,9.99,65,paid,20.91,2,9,8.1,89,88.7,15891,
+287450,Rise of Nations: Extended Edition,4.99,19.99,75,paid,62.13,6,9,63.4,89,94.7,15915,
 861650,Session: Skate Sim,9.99,39.99,75,paid,42.23,4,8,30.9,,83.2,15876,"No critic score yet, so player reviews carry the quality rating."
 313160,Farming Simulator 15,14.99,,0,paid,33.15,3,9,18.7,64,92.5,15872,
 621830,WRC 7 FIA World Rally Championship,0.99,19.99,95,paid,25.18,2,8,11.8,,82.4,15817,"No critic score yet, so player reviews carry the quality rating."
@@ -541,7 +555,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 469600,Legion TD 2 - Multiplayer Tower Defense,7.49,24.99,70,paid,74.97,7,9,116.7,,86.3,15320,"No critic score yet, so player reviews carry the quality rating."
 1390350,Webbed,5.99,9.99,40,paid,20.28,2,10,7.0,,97.6,15315,"No critic score yet, so player reviews carry the quality rating."
 872670,SCP: 5K,15.99,19.99,20,paid,24.21,2,8,11.3,,79.4,15251,"No critic score yet, so player reviews carry the quality rating."
-212070,Star Conflict,,,0,free,67.88,7,7,101.9,75,72.7,15238,
 578310,BRAIN / OUT,,,0,free,71.62,7,8,108.4,,82.0,15224,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1324780,Easy Red 2,5.84,8.99,35,paid,41.65,4,9,27.9,,90.4,15213,"No critic score yet, so player reviews carry the quality rating."
 335670,LISA: The Painful,9.99,19.99,50,paid,34.88,3,9,19.5,77,95.4,15199,
@@ -553,36 +566,39 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 627690,Idle Champions of the Forgotten Realms,,,0,free,75.12,7,8,133.8,,76.9,15072,"No critic score yet, so player reviews carry the quality rating."
 1338770,Sniper Ghost Warrior Contracts 2,3.99,39.99,90,paid,31.15,3,8,17.1,,83.8,15010,"No critic score yet, so player reviews carry the quality rating."
 851100,Touhou Luna Nights,8.99,17.99,50,paid,25.55,2,10,10.5,,97.3,14997,"No critic score yet, so player reviews carry the quality rating."
-8850,BioShock 2,1.99,19.99,90,paid,24.23,2,9,10.4,88,88.7,14987,
 1361510,Teenage Mutant Ninja Turtles: Shredder's Revenge,9.99,24.99,60,paid,15.93,1,9,4.9,84,94.3,14973,
 1084160,Jagged Alliance 3,8.99,44.99,80,paid,55.81,5,9,53.7,81,88.9,14961,
 2415010,A Date with Death,,,0,free,27.98,2,10,12.2,,98.0,14948,"No critic score yet, so player reviews carry the quality rating."
+1785150,Friends vs Friends,2.49,9.99,75,paid,20.56,2,8,8.3,,82.7,14889,"No critic score yet, so player reviews carry the quality rating."
 1488200,Symphony of War: The Nephilim Saga,6.99,19.99,65,paid,58.01,5,9,55.3,81,94.5,14881,
 2666510,Rusty's Retirement,3.49,6.99,50,paid,62.31,6,10,61.0,,96.7,14869,"No critic score yet, so player reviews carry the quality rating."
 2075070,KinitoPET,4.19,5.99,30,paid,13.16,1,9,3.6,,93.0,14780,"No critic score yet, so player reviews carry the quality rating."
-12150,Max Payne 2: The Fall of Max Payne,2.49,9.99,75,paid,19.11,2,9,6.7,86,94.4,14774,
 1331550,Big Ambitions,20.79,25.99,20,paid,50.74,5,9,41.0,,92.0,14774,"No critic score yet, so player reviews carry the quality rating."
 673880,"Warhammer 40,000: Mechanicus",2.99,29.99,90,paid,37.77,4,9,23.5,78,91.0,14645,
 858210,Nova Drift,6.29,17.99,65,paid,31.21,3,10,15.2,,95.6,14636,"No critic score yet, so player reviews carry the quality rating."
 320300,Car Mechanic Simulator 2015,1.19,19.99,94,paid,38.4,4,9,24.5,68,92.4,14625,Playtime is based on only a few players.
 1170880,Grimm's Hollow,,,0,free,12.39,1,10,3.1,,98.5,14620,"No critic score yet, so player reviews carry the quality rating."
 3480,Peggle Deluxe,0.99,4.99,80,paid,21.96,2,10,8.0,,97.7,14598,"No critic score yet, so player reviews carry the quality rating."
+259080,Just Cause 2: Multiplayer Mod,,,0,free,82.29,8,9,142.9,,91.6,14590,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 445220,Avorion,12.49,24.99,50,paid,87.44,8,9,184.1,,90.0,14588,"No critic score yet, so player reviews carry the quality rating."
 607080,Psychonauts 2,14.99,59.99,75,paid,38.75,3,9,23.2,89,95.6,14523,
 847370,Sunset Overdrive,4.99,19.99,75,paid,34.7,3,9,20.0,83,90.0,14513,
+232770,POSTAL,,,0,free,11.25,1,8,3.0,56,91.6,14510,
 601840,Griftlands,5.99,19.99,70,paid,33.76,3,9,18.4,84,93.6,14484,
+1766060,HumanitZ,9.99,19.99,50,paid,51.64,5,7,51.0,,74.3,14426,"No critic score yet, so player reviews carry the quality rating."
 914620,Mist Survival,8.79,10.99,20,paid,37.03,4,8,25.3,,75.6,14394,"No critic score yet, so player reviews carry the quality rating."
 377840,FINAL FANTASY IX,6.29,20.99,70,paid,55.14,5,9,48.6,84,95.1,14375,
 688420,Bad North: Jotunn Edition,2.99,14.99,80,paid,24.75,2,9,10.3,,93.3,14354,"No critic score yet, so player reviews carry the quality rating."
 690640,Trine 4: The Nightmare Prince,2.99,29.99,90,paid,25.13,2,9,11.3,81,88.6,14349,
 743450,Monster Prom,2.39,11.99,80,paid,19.76,2,9,7.3,73,93.0,14340,
-204340,Serious Sam II,2.49,9.99,75,paid,24.74,2,9,11.0,74,89.9,14321,
 589780,The Red Strings Club,2.99,14.99,80,paid,16.13,1,9,5.1,80,93.4,14319,
 383080,Sakura Clicker,,,0,free,12.91,1,8,3.8,,83.1,14311,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-10150,Prototype,5.99,19.99,70,paid,25.69,2,8,12.5,79,80.5,14294,
+1796470,Haste,11.99,19.99,40,paid,24.72,2,9,10.4,,92.2,14260,"No critic score yet, so player reviews carry the quality rating."
 1115690,"Yes, Your Grace",3.99,19.99,80,paid,20.63,2,9,8.0,,87.1,14240,"No critic score yet, so player reviews carry the quality rating."
 415200,Motorsport Manager,3.99,19.99,80,paid,76.39,7,9,116.9,81,91.7,14233,
+244160,Homeworld Remastered Collection,5.24,34.99,85,paid,33.82,3,9,19.3,86,87.9,14194,
 714120,Little Misfortune,5.99,19.99,70,paid,16.0,2,9,5.3,57,92.4,14187,
+278080,DYNASTY WARRIORS 8: Xtreme Legends Complete Edition,14.99,49.99,70,paid,44.62,4,8,35.2,71,83.9,14134,
 410340,Liftoff: FPV Drone Racing,14.99,19.99,25,paid,37.53,3,10,21.6,,95.2,14087,"No critic score yet, so player reviews carry the quality rating."
 3107330,Nodebuster,1.94,2.99,35,paid,16.4,1,10,4.9,,97.4,14078,"No critic score yet, so player reviews carry the quality rating."
 423230,Furi,3.99,19.99,80,paid,20.54,2,9,7.9,76,89.9,14077,
@@ -599,15 +615,14 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1239080,Door Kickers 2: Task Force North,14.99,24.99,40,paid,46.54,4,9,33.6,84,96.0,13650,
 613830,CHRONO TRIGGER,7.49,14.99,50,paid,38.15,4,9,24.1,,88.2,13600,"No critic score yet, so player reviews carry the quality rating."
 867210,Songs of Conquest,7.49,29.99,75,paid,30.95,3,9,16.7,,85.6,13566,"No critic score yet, so player reviews carry the quality rating."
+256290,Child of Light,4.49,14.99,70,paid,23.41,2,9,9.8,77,91.3,13501,
 456750,The Room Three,1.49,5.99,75,paid,20.95,2,10,7.6,,95.3,13459,"No critic score yet, so player reviews carry the quality rating."
 1061090,Jump King,2.72,12.99,79,paid,28.74,3,9,14.0,,89.8,13443,"No critic score yet, so player reviews carry the quality rating."
 835960,The Talos Principle 2,9.99,39.99,75,paid,50.97,5,9,40.6,88,94.9,13432,
 882790,Fate Seeker,10.54,21.09,50,paid,41.12,4,9,27.1,,90.7,13428,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-17300,Crysis,7.49,29.99,75,paid,23.27,2,8,10.3,91,80.0,13425,
 926990,WolfQuest: Anniversary Edition,29.99,,0,paid,59.81,5,10,54.8,,97.5,13377,"No critic score yet, so player reviews carry the quality rating."
 965200,Walking Zombie 2,,,0,free,33.35,3,9,18.8,,87.5,13358,"No critic score yet, so player reviews carry the quality rating."
 2291760,Papa's Freezeria Deluxe,4.79,5.99,20,paid,33.8,3,10,16.9,,99.3,13356,"No critic score yet, so player reviews carry the quality rating."
-206190,Gunpoint,1.99,9.99,80,paid,16.47,1,9,5.1,83,97.5,13333,Playtime is based on only a few players.
 1382070,Viewfinder,6.24,24.99,75,paid,17.2,2,9,5.6,84,94.5,13325,
 1525700,Tavern Master,2.99,14.99,80,paid,32.54,3,9,17.1,,92.1,13314,"No critic score yet, so player reviews carry the quality rating."
 764790,The Messenger,3.99,19.99,80,paid,33.43,3,9,18.2,83,92.6,13283,
@@ -619,7 +634,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1674170,Sprocket,19.99,,0,paid,51.56,5,9,42.3,,92.4,13066,"No critic score yet, so player reviews carry the quality rating."
 1147690,NGU IDLE,,,0,free,107.93,10,10,549.4,,95.6,12999,"No critic score yet, so player reviews carry the quality rating."
 799600,Cosmoteer: Starship Architect & Commander,12.99,19.99,35,paid,62.0,6,9,62.5,,94.2,12915,"No critic score yet, so player reviews carry the quality rating."
-39000,Moonbase Alpha,,,0,free,7.32,1,9,1.4,,90.5,12871,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1182620,Impostor Factory,1.99,9.99,80,paid,15.12,1,9,4.5,80,95.8,12870,
 420110,NEKOPARA Vol. 2,3.99,9.99,60,paid,15.89,1,10,4.7,,96.9,12863,"No critic score yet, so player reviews carry the quality rating."
 342200,MechWarrior Online Legends,,,0,free,70.82,7,8,107.1,,80.4,12837,"No critic score yet, so player reviews carry the quality rating."
@@ -630,6 +644,7 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 914800,Coffee Talk,6.49,12.99,50,paid,19.94,2,9,7.3,76,94.7,12613,
 1301720,Escape Room - Der kranke Kollege,,,0,free,9.46,1,8,2.3,,80.7,12573,"No critic score yet, so player reviews carry the quality rating."
 1285670,Post Void,2.09,2.99,30,paid,10.56,1,10,2.4,,96.8,12411,"No critic score yet, so player reviews carry the quality rating."
+242550,Rayman Legends,19.99,,0,paid,35.0,3,9,20.1,89,89.9,12389,
 1307580,TOEM: A Photo Adventure,1.99,19.99,90,paid,20.19,2,10,7.1,79,99.1,12287,
 400910,Rabi-Ribi,7.19,17.99,60,paid,47.64,4,10,34.5,,95.3,12273,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 909080,Cube Escape: Paradox,,,0,free,16.51,1,10,5.0,,97.1,12258,"No critic score yet, so player reviews carry the quality rating."
@@ -645,7 +660,6 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1594320,Captain of Industry,24.49,34.99,30,paid,71.95,7,9,97.1,,90.3,11657,"No critic score yet, so player reviews carry the quality rating."
 962400,Granny,7.99,,0,paid,22.14,2,9,8.4,,94.2,11635,"No critic score yet, so player reviews carry the quality rating."
 846770,DYSMANTLE,6.99,19.99,65,paid,49.85,5,9,40.2,,90.7,11622,"No critic score yet, so player reviews carry the quality rating."
-1745510,Lunacid,13.99,,0,paid,34.72,3,9,19.6,,90.6,11601,"No critic score yet, so player reviews carry the quality rating."
 732430,Superflight,2.99,,0,paid,18.64,2,10,6.2,,96.4,11585,"No critic score yet, so player reviews carry the quality rating."
 317360,Double Action: Boogaloo,,,0,free,9.64,1,9,2.1,,93.0,11410,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 648100,Raging Loop,11.99,29.99,60,paid,47.52,4,10,34.2,,95.7,11342,"No critic score yet, so player reviews carry the quality rating."
@@ -654,316 +668,326 @@ appid,name,price,was,off,avail,fair,content,quality,H,Pc,Pu,n,notes
 1059990,Trombone Champ,4.49,14.99,70,paid,19.27,2,9,6.6,82,97.9,11263,
 1369320,Virtual Cottage,,,0,free,43.82,4,10,28.3,,97.7,11105,"No critic score yet, so player reviews carry the quality rating."
 458710,Kingdom Rush Frontiers - Tower Defense,4.99,9.99,50,paid,40.1,4,10,24.1,,96.7,10880,"No critic score yet, so player reviews carry the quality rating."
-1740720,Have a Nice Death,7.49,24.99,70,paid,23.04,2,8,9.9,81,85.8,10813,
 589590,Kindergarten,0.99,4.99,80,paid,19.8,2,10,6.8,,96.8,10658,"No critic score yet, so player reviews carry the quality rating."
 650700,Yume Nikki,,,0,free,15.37,1,9,4.5,,94.3,10652,"No critic score yet, so player reviews carry the quality rating."
 2124120,SULFUR,23.99,29.99,20,paid,47.55,4,9,37.7,,87.6,10464,"No critic score yet, so player reviews carry the quality rating."
-1735700,Back to the Dawn,17.99,23.99,25,paid,56.83,5,9,52.8,81,94.5,10445,
 1281800,Samsara Room,,,0,free,7.98,1,10,1.5,,97.1,10258,"No critic score yet, so player reviews carry the quality rating."
-1732190,FATAL FRAME / PROJECT ZERO: Maiden of Black Water,23.99,39.99,40,paid,28.17,3,8,14.4,,82.6,6549,"No critic score yet, so player reviews carry the quality rating."
-1737340,Noobs Want to Live,3.24,4.99,35,paid,24.05,2,9,10.2,,89.3,4982,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755830,Astrea: Six-Sided Oracles,14.99,24.99,40,paid,36.11,3,9,21.2,85,91.6,4561,
-1750770,Starcom: Unknown Space,9.99,24.99,60,paid,46.63,4,9,34.2,,92.3,4500,"No critic score yet, so player reviews carry the quality rating."
-1730590,The Entropy Centre,3.99,19.99,80,paid,25.4,2,9,11.3,,89.0,4470,"No critic score yet, so player reviews carry the quality rating."
-1723780,Finnish Cottage Simulator,12.74,14.99,15,paid,36.15,3,9,20.4,,93.8,3706,"No critic score yet, so player reviews carry the quality rating."
-1742930,Looking Up I See Only A Ceiling,1.39,1.99,30,paid,10.14,1,9,2.5,,87.8,3594,"No critic score yet, so player reviews carry the quality rating."
-1731070,Asterigos: Curse of the Stars,8.74,34.99,75,paid,31.18,3,8,18.0,,77.9,3521,"No critic score yet, so player reviews carry the quality rating."
-1737870,REKA,12.99,19.99,35,paid,40.23,4,8,28.3,,82.4,3492,"No critic score yet, so player reviews carry the quality rating."
-1743850,HYPER DEMON,3.74,14.99,75,paid,19.55,2,9,6.9,88,94.2,3375,
-1747760,Momodora: Moonlit Farewell,10.19,16.99,40,paid,25.8,2,9,11.5,84,92.0,3298,
-1726400,The Death | Thần Trùng,5.99,,0,paid,16.96,2,9,5.5,,90.9,2981,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740300,Smushi Come Home,7.99,19.99,60,paid,18.22,2,10,5.8,,99.0,2805,"No critic score yet, so player reviews carry the quality rating."
-1730700,We Love Katamari REROLL+ Royal Reverie,7.49,29.99,75,paid,23.06,2,10,8.9,,95.6,2690,"No critic score yet, so player reviews carry the quality rating."
+1764390,BAD END THEATER,5.99,9.99,40,paid,9.5,1,10,2.0,,97.5,10069,"No critic score yet, so player reviews carry the quality rating."
+1771980,The Operator,9.09,13.99,35,paid,14.95,1,9,4.6,78,91.5,8888,
+1787090,MyDockFinder,3.99,4.99,20,paid,43.87,4,7,36.1,,73.3,7474,"No critic score yet, so player reviews carry the quality rating."
+1796220,Laika: Aged Through Blood,2.99,19.99,85,paid,38.38,4,9,24.0,83,91.5,6734,
+1794960,Sonic Origins,8.99,29.99,70,paid,27.51,3,8,14.4,,76.7,6509,"No critic score yet, so player reviews carry the quality rating."
+1792250,Serious Sam: Siberian Mayhem,4.99,19.99,75,paid,16.91,2,9,5.7,70,92.1,5261,
+1776970,月に寄りそう乙女の作法,17.19,39.99,57,paid,42.82,4,10,27.1,,97.5,4576,"No critic score yet, so player reviews carry the quality rating."
+1785650,TopSpin 2K25,14.99,19.99,25,paid,34.87,4,5,25.8,,53.9,4182,"No critic score yet, so player reviews carry the quality rating."
+1765350,候鸟,3.29,10.99,70,paid,18.63,2,10,6.1,,97.4,3975,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1763050,Fears to Fathom - Norwood Hitchhike,2.99,4.99,40,paid,7.56,1,9,1.5,,87.3,3436,"No critic score yet, so player reviews carry the quality rating."
+1777620,Soul Hackers 2,11.99,59.99,80,paid,46.67,5,7,42.3,,65.6,3329,"No critic score yet, so player reviews carry the quality rating."
+1786790,Magical Girl Celesphonia,12.99,19.99,35,paid,34.6,3,10,18.4,,95.8,3203,"No critic score yet, so player reviews carry the quality rating."
+1796790,Chef RPG,13.99,19.99,30,paid,53.96,5,9,49.4,,87.9,2819,"No critic score yet, so player reviews carry the quality rating."
+1775490,Slice & Dice,8.99,,0,paid,41.71,4,10,25.9,,96.9,2582,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1764530,Sailwind,24.99,,0,paid,52.47,5,9,45.9,,88.8,2387,"No critic score yet, so player reviews carry the quality rating."
-1735950,Paper Bride,3.99,7.99,50,paid,13.27,1,9,3.7,,91.2,2306,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1730680,Klonoa Phantasy Reverie Series,9.99,39.99,75,paid,23.1,2,9,9.1,,94.3,2264,"No critic score yet, so player reviews carry the quality rating."
-1732430,Neighbors: Suburban Warfare,,,0,free,19.16,2,7,7.9,,66.7,2210,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1734320,Brutal Orchestra,13.99,19.99,30,paid,32.62,3,10,16.1,,97.6,2103,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726190,No Straight Roads: Encore Edition,6.24,24.99,75,paid,23.4,2,9,9.8,,89.0,2091,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747650,The Darkest Tales — Into the Nightmare,,,0,free,24.09,2,9,10.7,,85.2,1867,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1749860,Lushfoil Photography Sim,7.49,14.99,50,paid,14.46,1,9,4.3,79,91.7,1847,
-1725640,Sudocats,0.99,1.99,50,paid,17.02,1,10,5.2,,98.5,1843,"No critic score yet, so player reviews carry the quality rating."
-1761380,Otherworld Legends,,,0,free,20.89,2,7,9.2,,67.0,1725,"No critic score yet, so player reviews carry the quality rating."
-1729790,Escape From School,,,0,free,5.73,1,6,1.1,,61.0,1660,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766100,The Last Hero of Nostalgaia,6.24,24.99,75,paid,32.25,3,8,19.1,,78.2,2241,"No critic score yet, so player reviews carry the quality rating."
+1777430,恋爱绮谭 不存在的真相,7.69,13.99,45,paid,21.93,2,9,8.3,,94.2,2213,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1769170,Shattered Pixel Dungeon,4.99,9.99,50,paid,36.48,3,10,20.4,,95.3,2206,"No critic score yet, so player reviews carry the quality rating."
+1776380,STAR OCEAN THE DIVINE FORCE,17.99,59.99,70,paid,33.33,3,7,21.4,,66.8,2097,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1796580,Sorry We're Closed,17.49,24.99,30,paid,26.17,2,9,11.3,83,97.7,2039,
+1781160,Electrician Simulator - First Shock,,,0,free,6.59,1,8,1.3,,80.5,1902,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1779200,Thrive,3.49,4.99,30,paid,24.04,2,9,9.9,,92.2,1761,"No critic score yet, so player reviews carry the quality rating."
+1772830,Rusted Moss,7.99,19.99,60,paid,31.69,3,9,17.3,78,89.1,1748,
+1768280,Ozymandias: Bronze Age Empire Sim,4.49,14.99,70,paid,28.5,3,9,14.0,,88.0,1681,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
 1173510,XSOverlay,8.99,9.99,10,paid,85.24,8,9,183.7,,85.4,1612,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1759380,Bandle Tale: A League of Legends Story,6.24,24.99,75,paid,23.79,2,8,11.0,,78.8,1445,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732740,Sakura Hime,2.79,3.99,30,paid,5.61,1,9,0.9,,92.1,1408,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1730250,Pan'orama,1.39,13.99,90,paid,27.24,3,9,12.8,,88.7,1380,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1750570,Subway Midnight,1.49,9.99,85,paid,8.72,1,8,2.1,,77.4,1330,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1754840,Hacker Simulator,16.24,24.99,35,paid,13.04,1,7,4.1,,74.1,1280,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755910,Capcom Arcade 2nd Stadium,14.99,59.99,75,paid,7.82,1,7,1.8,,68.4,1272,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761620,Headbangers: Rhythm Royale,1.99,19.99,90,paid,5.42,1,7,1.0,,70.2,1211,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1746930,SunnySide,19.99,,0,paid,24.25,2,7,11.9,,66.7,1170,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1734680,INCISION,8.99,14.99,40,paid,17.5,2,9,6.1,,85.5,1139,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726130,Pathless Woods,14.99,19.99,25,paid,57.44,6,8,62.8,,79.2,1121,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1744330,No More Heroes 3,19.99,39.99,50,paid,25.81,3,8,12.8,,77.9,1096,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755350,BBQ Simulator: The Squad,1.59,3.99,60,paid,10.43,1,8,2.7,,80.4,1090,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740930,JellyCar Worlds,1.99,7.99,75,paid,14.52,1,10,4.0,,96.7,1086,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1741640,Shadows of Forbidden Gods,2.99,19.99,85,paid,28.03,3,9,13.1,,91.6,1071,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761780,Creepy Tale 3: Ingrid Penance,3.99,9.99,60,paid,19.12,2,9,6.8,,90.0,1055,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733060,Ever Seen A Cat?,0.99,4.99,80,paid,6.11,1,10,1.0,,97.7,1020,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1729410,Earthling's Undertaking,2.19,10.99,80,paid,13.31,1,7,4.3,,65.4,1005,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1731520,Ark Mobius: Censored Edition,3.24,4.99,35,paid,21.2,2,9,7.8,,94.2,998,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733240,Phantom Fury,4.99,24.99,80,paid,24.0,2,6,12.0,,62.5,960,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755300,Smart Factory Tycoon,1.04,14.99,93,paid,15.46,2,6,5.7,,59.5,940,"No critic score yet, so player reviews carry the quality rating."
-1730360,I'm on Observation Duty 4,3.99,4.99,20,paid,21.58,2,10,7.8,,97.2,853,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1731200,TRATRITLE,11.99,19.99,40,paid,19.1,2,9,6.6,,93.6,838,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1762270,Obama Boss Fight,1.79,2.99,40,paid,14.25,1,10,4.0,,95.1,817,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1762010,Wrought Flesh,9.99,19.99,50,paid,18.78,2,7,7.5,,73.7,816,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755100,The Last Clockwinder,7.49,24.99,70,paid,18.9,2,10,6.3,,96.3,814,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726120,Cursed to Golf,1.99,19.99,90,paid,16.62,2,7,6.1,80,72.4,809,Playtime is based on only a few players.
-1748390,Rocket Bot Royale,0.92,2.99,69,paid,53.02,5,9,48.3,,86.5,783,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724770,Castle Of Alchemists,5.99,14.99,60,paid,8.25,1,8,1.9,,81.4,775,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1727210,MINDHACK,10.39,12.99,20,paid,20.53,2,9,7.5,,93.5,751,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1743830,One Military Camp,12.49,24.99,50,paid,24.43,2,8,11.7,,76.5,742,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739900,Death of the Reprobate,9.74,12.99,25,paid,13.02,1,9,3.5,81,96.4,731,Playtime is based on only a few players.
-1731460,LEGO Brawls,9.99,,0,paid,34.24,3,8,21.3,,78.9,722,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724140,Craftomation 101: Programming & Craft,10.34,14.99,31,paid,24.36,2,8,11.0,,83.8,705,"No critic score yet, so player reviews carry the quality rating."
-1737690,Yacht Dice,0.59,0.99,40,paid,13.34,1,8,4.1,,78.2,703,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1750030,Post Trauma,6.74,14.99,55,paid,17.0,2,7,6.3,,73.3,703,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1736400,TramSim Munich - The Tram Simulator,17.49,34.99,50,paid,42.45,4,7,34.5,,66.7,687,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732920,Bulanci,,,0,free,62.86,6,7,84.6,,67.3,681,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732750,Havsala: Into the Soul Palace,2.39,11.99,80,paid,12.2,1,9,3.2,,90.9,669,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739300,Smack Studio,11.99,14.99,20,paid,46.92,4,8,37.9,,84.7,645,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733890,"Warhammer 40,000: Battle Sister",6.99,19.99,65,paid,12.04,1,7,3.6,,69.0,635,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755180,Brewpub Simulator,2.69,17.99,85,paid,15.55,2,6,5.8,,59.4,616,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732330,Ys IX -Monstrum NOX-,21.99,54.99,60,paid,55.88,5,9,52.1,,89.9,614,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755580,The Jackbox Party Starter,9.99,19.99,50,paid,17.57,2,9,5.7,,93.8,581,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1735420,Fake Hostel,0.89,4.99,82,paid,45.42,5,6,41.3,,61.0,579,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733250,Turbo Kid,9.99,19.99,50,paid,25.29,2,9,10.7,,93.6,579,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726730,You Must,1.33,1.99,33,paid,7.5,1,8,1.6,,75.9,540,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1730260,Retro Gadgets,14.99,19.99,25,paid,18.5,2,9,6.5,,89.6,536,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747050,Sam & Max: Beyond Time and Space,8.99,19.99,55,paid,28.9,3,10,13.3,84,99.1,535,Playtime is based on only a few players.
-1759350,Space Trash Scavenger,9.99,19.99,50,paid,52.4,5,8,48.9,,83.0,528,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1736290,Crime O'Clock,1.99,19.99,90,paid,39.63,4,7,29.8,69,68.8,520,Playtime is based on only a few players.
-1744910,[Chilla's Art] The Radio Station | 深夜放送,3.74,4.99,25,paid,8.38,1,7,2.0,,73.6,508,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1754960,Astride,19.99,24.99,20,paid,12.92,1,5,4.5,,52.4,506,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1738610,First Class Escape: The Train of Thought,3.49,6.99,50,paid,14.07,1,7,4.7,,70.6,503,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1741160,Catch Me!,0.99,1.99,50,paid,4.97,1,5,1.0,,52.3,495,"No critic score yet, so player reviews carry the quality rating."
-1734070,Touhou ~Red Empress Devil.,2.69,8.99,70,paid,7.14,1,7,1.6,,69.9,478,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733880,Gunvolt Chronicles: Luminous Avenger iX 2,8.74,24.99,65,paid,14.02,1,7,4.6,,71.2,475,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739880,Blood And Zombies,1.99,9.99,80,paid,14.02,1,5,5.2,,52.3,472,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1751350,Wild Indigo Ranch,4.99,19.99,75,paid,54.7,5,7,59.3,,70.4,467,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724320,Noelle Does Her Best!,15.99,19.99,20,paid,24.7,2,9,11.2,,85.1,457,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724440,Epic Fantasy Battle Simulator,4.99,9.99,50,paid,7.23,1,8,1.5,,84.0,456,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726760,Curse Crackers: For Whom the Belle Toils,4.49,14.99,70,paid,21.5,2,9,8.0,,94.4,447,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1734390,The Pioneers: Surviving Desolation,29.99,,0,paid,31.75,3,7,19.6,,65.9,443,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740240,100 hidden cups,0.54,0.99,45,paid,2.51,1,4,0.4,,42.6,439,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1749750,Disgaea 6 Complete,35.99,59.99,40,paid,72.84,7,6,133.7,,63.6,439,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1751630,Hello Lady! - Complete Edition,15.89,29.99,47,paid,38.16,4,9,24.6,,86.4,433,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1750710,Boxville,3.49,6.99,50,paid,14.32,1,9,4.1,,92.6,421,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1742360,Esports History,6.99,9.99,30,paid,24.88,2,8,12.0,,77.8,410,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1725340,Elypse,1.49,9.99,85,paid,18.34,2,7,7.2,,73.8,405,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740680,Voodoo Detective,9.99,,0,paid,27.56,2,10,12.2,,95.8,377,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733170,Killing Time: Resurrected,8.74,24.99,65,paid,18.82,2,9,6.5,,92.3,375,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739070,Bone's Cafe,4.49,14.99,70,paid,47.65,4,10,34.1,,96.2,368,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733110,Of Life and Land,12.49,24.99,50,paid,64.67,6,9,77.7,,86.1,368,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733500,Looking for Aliens,1.59,7.99,80,paid,22.95,2,10,8.8,,95.5,357,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1736550,Deflector,4.99,19.99,75,paid,14.74,1,9,4.5,,87.0,354,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1731260,Sketch Crawler,3.15,7.0,55,paid,4.0,1,9,0.6,,86.0,350,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1742610,Spirits of the Hellements - TD,4.79,11.99,60,paid,49.79,5,9,38.8,,93.2,340,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740850,角斗士学院（Gladiator School）,5.99,,0,paid,20.89,2,9,7.7,,93.2,338,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755030,Mothmen 1966,3.59,8.99,60,paid,11.43,1,9,2.9,,91.2,329,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745170,Primitier,9.99,19.99,50,paid,64.69,6,9,69.0,,94.5,328,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761900,EXOME,7.49,14.99,50,paid,10.48,1,8,2.8,,79.8,327,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1748230,RESTLESS SOUL,2.99,14.99,80,paid,13.68,1,9,3.9,,91.3,323,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1728660,Rush Rally Origins,4.49,14.99,70,paid,26.44,2,10,11.4,,95.3,322,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1727000,YuuYuu Jiteki no Yuukarin,9.59,15.99,40,paid,18.66,2,9,6.5,,90.8,283,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1748660,Voice of Cards: The Forsaken Maiden,11.99,29.99,60,paid,29.19,3,7,16.8,,65.9,276,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1727520,Yamafuda! 2nd station,6.49,12.99,50,paid,14.02,1,10,3.8,,97.1,274,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745690,Deluge: Threnody of Crashing Waves,,,0,free,12.11,1,9,3.3,,85.9,262,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1748750,Crystarise,12.79,15.99,20,paid,59.44,6,8,69.7,,77.0,256,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1725950,魔塔地牢,0.98,2.99,67,paid,32.74,3,7,20.5,,70.4,247,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1750110,Frenzy VR,10.04,14.99,33,paid,6.85,1,6,1.6,,55.7,246,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732650,Fighting Robots,1.49,2.99,50,paid,14.29,2,6,5.2,,55.3,244,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1731870,Viral Firar,,,0,free,2.79,1,8,0.3,,81.4,237,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745480,Phantom Project,2.49,4.99,50,paid,10.17,1,8,2.6,,82.6,236,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1729140,Hired 2 Die,4.99,9.99,50,paid,21.65,2,8,9.0,,83.7,233,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1734110,Frog Legs,0.98,2.99,67,paid,3.68,1,9,0.5,,89.7,232,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747830,Blossom Tales II: The Minotaur Prince,6.74,14.99,55,paid,34.83,3,9,19.8,,90.4,230,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1743080,Night Cascades,3.99,9.99,60,paid,10.65,1,9,2.5,,92.0,226,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747890,Demon Turf: Neon Splash,2.99,4.99,40,paid,16.35,1,10,5.0,,95.5,222,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726750,Hidden Cats in Santa's Realm,2.79,3.99,30,paid,11.05,1,10,2.6,,97.7,218,"No critic score yet, so player reviews carry the quality rating."
-1728840,Beneath the Mountain,14.99,24.99,40,paid,28.65,3,7,16.2,,66.4,217,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740070,Heliopedia,2.49,4.99,50,paid,20.51,2,9,7.9,,88.0,216,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745980,PowerSimulator,1.59,1.99,20,paid,12.35,1,4,4.8,,41.3,213,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740660,Miraculous: Rise of the Sphinx,14.99,49.99,70,paid,28.34,3,5,17.7,,52.4,210,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745680,Odd Remedy,4.99,9.99,50,paid,10.89,1,9,2.8,,87.1,210,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1729940,The Tribe Must Survive,14.99,,0,paid,7.09,1,7,1.5,,67.1,207,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739650,Dimensions: Dreadnought Architect,15.99,,0,paid,16.94,2,5,7.0,,54.4,204,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739000,Franchise Hockey Manager 8,19.99,,0,paid,77.32,8,8,140.8,,80.3,203,"No critic score yet, so player reviews carry the quality rating."
-1729300,PlayForm: Human Dynamics,7.19,19.99,64,paid,16.64,2,9,5.5,,88.1,193,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745790,City Zoomer,1.99,4.99,60,paid,41.48,4,9,26.6,,93.7,191,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1730080,Beyond the Long Night,1.79,17.99,90,paid,15.57,2,7,5.5,76,71.8,188,Playtime is based on only a few players.
-1760240,Skator Gator,0.89,2.99,70,paid,6.6,1,9,1.2,,91.4,187,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724390,Power Chord,19.99,,0,paid,34.89,3,7,23.1,,71.0,186,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724000,Time Lock VR 2,1.67,11.99,86,paid,1.45,1,9,0.1,,85.9,185,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1758920,Witch Explorer,4.89,6.99,30,paid,17.6,2,9,6.0,,90.0,180,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1727180,NeverAwake,11.99,19.99,40,paid,9.1,1,9,2.0,84,96.6,176,Playtime is based on only a few players.
-1724910,幻想曹操传 Fantasy of Caocao,0.69,1.99,65,paid,16.0,2,3,8.5,,31.6,174,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1727420,Midinous,17.49,24.99,30,paid,49.02,4,10,36.6,,95.3,170,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1738520,Bikini Armour Explorers,7.99,15.99,50,paid,26.79,3,7,14.1,,71.0,169,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732340,DEMON GAZE EXTRA,4.99,49.99,90,paid,53.71,5,7,56.9,,69.5,167,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1760330,Noreya: The Gold Project,5.99,9.99,40,paid,32.1,3,8,18.1,,83.7,166,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732060,Makai Kingdom: Reclaimed and Rebound,7.99,19.99,60,paid,22.15,2,9,9.0,,87.5,160,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1728830,Space Docker VR,1.49,14.99,90,paid,16.84,2,9,5.3,,94.3,158,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732390,Nayuta no Kiseki: KAI,6.99,34.99,80,paid,53.27,5,9,49.4,,85.4,158,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1728520,Xuan-Yuan Sword V,3.99,9.99,60,paid,63.67,7,6,93.3,,60.0,155,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761870,FLASHOUT 3,1.99,19.99,90,paid,13.44,2,4,5.2,,44.8,154,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1754150,Car Tuning Simulator,0.49,0.99,51,paid,1.24,1,5,0.1,,46.9,147,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1753790,She Will Shoot,0.49,0.99,51,paid,24.4,3,5,13.4,,52.4,145,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1756020,Super Roboy,8.99,14.99,40,paid,26.16,2,9,11.4,,93.0,142,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732420,Spanky!,5.99,9.99,40,paid,39.25,4,8,27.6,,79.6,142,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1726360,Peter's Adventures in English [Learn English],3.74,14.99,75,paid,4.03,1,8,0.6,,79.7,138,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1749010,Royal Order,17.99,29.99,40,paid,35.72,3,9,20.6,,91.2,136,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1730920,Hatch,2.79,3.99,30,paid,5.58,1,7,1.1,,68.9,135,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1759130,Time Idle RPG,,,0,free,4.72,1,4,1.1,,35.6,132,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1744970,Petit Island,3.74,14.99,75,paid,16.93,2,8,6.1,,79.5,132,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1751270,GunsBox VR,,,0,free,4.46,1,7,0.7,,71.0,131,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1741120,Fantasy General,3.99,9.99,60,paid,12.95,1,9,3.4,,94.7,131,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1752150,Slobbish Dragon Princess 2,7.49,14.99,50,paid,8.78,1,10,1.8,,97.7,128,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1759870,The Repair House: Restoration Sim,1.99,19.99,90,paid,3.07,1,5,0.5,,53.2,124,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761290,Japanese Rail Sim: Journey to Kyoto,14.99,59.99,75,paid,13.64,1,9,4.0,,87.5,120,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1753100,舔狗模拟器,2.49,4.99,50,paid,13.59,1,6,4.5,,62.7,118,"No critic score yet, so player reviews carry the quality rating."
-1749770,Twofold,9.99,19.99,50,paid,33.78,3,10,17.2,,97.5,118,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740140,SWAT,,,0,free,2.08,1,4,0.3,,35.3,116,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740310,Tiny Witch,2.49,9.99,75,paid,14.99,1,8,5.0,,78.4,116,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1750740,战棋三国英雄,7.64,16.99,55,paid,96.32,9,9,311.5,,87.6,113,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1757580,Open Wheel Manager 2,4.39,9.99,56,paid,51.26,5,7,50.5,,73.2,112,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1725360,looK INside - Chapter 2,1.04,6.99,85,paid,12.68,1,7,3.9,,69.4,111,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1737760,Platonic,3.99,19.99,80,paid,13.07,1,9,3.8,,86.4,110,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1758910,Time Commando,1.79,5.99,70,paid,15.05,1,9,4.6,80,94.4,107,Playtime is based on only a few players.
+1798010,Mega Man Battle Network Legacy Collection Vol. 1,9.99,39.99,75,paid,28.46,3,9,14.3,80,87.7,1549,
+1769420,Noble Fates,18.74,24.99,25,paid,54.55,5,8,53.6,,82.9,1489,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1782570,Beer Factory,4.74,18.99,75,paid,15.92,2,4,7.3,,41.3,1478,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1783780,OHV,18.74,24.99,25,paid,52.42,5,9,45.0,,90.3,1337,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1783360,Meg's Monster,8.99,14.99,40,paid,15.49,1,9,4.6,85,96.6,1322,Playtime is based on only a few players.
+1784570,Trainz Railroad Simulator 2022,7.99,39.99,80,paid,32.59,3,7,20.0,,74.3,1277,"No critic score yet, so player reviews carry the quality rating."
+1782330,Green Hell VR,4.99,19.99,75,paid,10.64,1,6,3.0,83,57.3,1256,Playtime is based on only a few players.
+1762930,Goat Simulator: Remastered,9.89,29.99,67,paid,28.0,3,9,13.5,,88.3,1225,"No critic score yet, so player reviews carry the quality rating."
+1778840,Spirit of the North 2,10.49,29.99,65,paid,49.29,5,9,41.5,,85.9,1160,"No critic score yet, so player reviews carry the quality rating."
+1799220,Escape: Malice,2.39,7.99,70,paid,3.82,1,2,0.9,,24.0,1002,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1797610,Barro 22,0.49,4.99,90,paid,13.98,1,9,4.1,,88.9,953,"No critic score yet, so player reviews carry the quality rating."
+1781260,Promenade,4.99,19.99,75,paid,26.36,2,9,11.4,,94.5,912,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1765780,ADACA,12.49,24.99,50,paid,25.12,2,9,10.8,,91.5,899,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1794780,SiNiSistar Lite Version,2.99,4.99,40,paid,8.9,1,9,2.0,,86.0,893,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1773180,The Matriarch,2.99,4.99,40,paid,5.82,1,8,1.1,,75.4,866,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787480,Metro Simulator 2,3.74,14.99,75,paid,11.54,1,6,3.4,,64.2,838,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786670,仙绣剑缘录,11.99,,0,paid,97.46,9,9,362.0,,85.5,829,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1784780,Hero of the Kingdom: The Lost Tales 2,1.39,6.99,80,paid,14.34,1,9,4.3,,88.5,790,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1768470,The Heroes Around Me,4.19,6.99,40,paid,14.94,1,10,4.3,,95.2,770,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1783280,Ghostlore,9.99,19.99,50,paid,20.14,2,8,8.1,,81.4,763,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1792820,Blade&Sword,3.59,5.99,40,paid,27.71,3,7,15.2,,67.1,753,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1789030,Maid Cafe on Electric Street,7.59,18.99,60,paid,25.16,2,8,11.6,,84.1,744,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1798780,Dimension Tripper Neptune: TOP NEP,2.99,4.99,40,paid,3.36,1,9,0.4,,94.7,741,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766010,Force Reboot,1.19,2.99,60,paid,11.54,1,9,2.9,,94.0,717,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1767560,Pro Cycling Manager 2022,39.99,,0,paid,102.04,10,8,583.1,,84.9,707,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1768650,Path of the Abyss,5.59,6.99,20,paid,37.31,3,9,22.0,,92.7,681,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766390,FORWARD: Escape the Fold - Ultimate Edition,9.99,,0,paid,24.11,2,9,10.7,,85.5,676,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1780940,Inquisitor’s Heart and Soul,1.31,11.99,89,paid,5.59,1,8,1.0,,78.0,663,"No critic score yet, so player reviews carry the quality rating."
+1789490,"Love, Ghostie",7.99,19.99,60,paid,23.47,2,10,9.1,,96.5,662,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1793090,Blockbuster Inc.,4.99,24.99,80,paid,26.01,3,6,14.3,75,52.0,644,Playtime is based on only a few players.
+1781890,The Coma 2B: Catacomb,3.74,14.99,75,paid,28.19,3,8,15.2,,75.0,641,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770390,Bound by Love,10.49,14.99,30,paid,19.65,2,8,7.6,,84.1,636,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1791590,Sunset Hills,12.59,17.99,30,paid,26.44,3,6,14.2,,63.1,618,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1797680,Wee Tanks!,9.99,,0,paid,6.98,1,9,1.3,,90.3,610,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1798020,Mega Man Battle Network Legacy Collection Vol. 2,9.99,39.99,75,paid,27.3,3,9,13.3,80,87.1,596,Playtime is based on only a few players.
+1773890,100 hidden dogs,0.54,0.99,45,paid,2.57,1,9,0.3,,93.2,587,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1769320,Athanasy,4.49,9.99,55,paid,14.41,1,10,4.0,,96.8,571,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1771360,Gerda: A Flame in Winter,3.99,19.99,80,paid,23.41,2,9,9.5,84,94.6,558,Playtime is based on only a few players.
+1771180,No Fair Play,2.99,,0,paid,8.15,1,9,1.7,,90.5,537,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1782150,OVERLORD: ESCAPE FROM NAZARICK,11.99,29.99,60,paid,20.1,2,7,8.7,,65.5,536,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1788100,Saimin Gakushū: Secret Desire,3.99,19.99,80,paid,12.25,1,7,3.7,,74.0,524,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1767170,Super Bullet Break,4.99,19.99,75,paid,21.47,2,8,9.1,,79.9,523,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766720,Outlanders,9.99,,0,paid,38.49,4,9,24.1,,89.7,515,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766790,100 hidden birds 2,0.54,0.99,45,paid,3.84,1,9,0.5,,93.1,504,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1772910,Dead District: Survival,0.99,9.99,90,paid,5.93,1,5,1.4,,47.0,500,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1788170,FILTHY US,0.99,1.99,50,paid,5.63,1,7,1.1,,68.1,477,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1775550,Gary Grigsby's War in the East 2,39.99,79.99,50,paid,74.62,7,9,105.9,,91.4,474,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1762570,Space Reign,15.99,19.99,20,paid,35.56,4,7,23.7,,73.8,462,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1788850,你已经猜到结局了吗,3.99,7.99,50,paid,21.24,2,9,8.0,,92.8,444,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1796200,Who's Who?,4.99,,0,paid,14.04,1,8,4.6,,75.2,432,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1780270,Laptop Tycoon,7.99,,0,paid,9.02,1,7,2.2,,73.6,413,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1768780,Of Blades & Tails,3.74,14.99,75,paid,23.75,2,8,11.2,,76.0,412,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1768880,KAMIMAHOU 神之国的魔法使,11.99,29.99,60,paid,46.64,4,8,38.2,,82.5,411,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1769980,Mask of the Rose,7.99,19.99,60,paid,21.03,2,8,9.0,,76.5,405,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1763740,Cover Fire: Offline Shooting Game,,,0,free,6.61,1,7,1.4,,71.4,398,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1790370,Rogue AI Simulator,2.39,11.99,80,paid,12.31,1,8,3.5,,81.6,396,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1793030,Romancing SaGa -Minstrel Song- Remastered,9.99,24.99,60,paid,37.75,4,8,24.4,,84.8,394,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1783680,Thalassa: Edge of the Abyss,6.79,19.99,66,paid,21.12,2,9,8.2,,88.7,373,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1789650,NEKO-MIMI SWEET HOUSEMATES Vol. 1,7.99,15.99,50,paid,7.96,1,9,1.6,,94.1,371,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1781350,Fireboy & Watergirl: Fairy Tales,0.89,0.99,10,paid,9.43,1,9,2.1,,93.4,364,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1780070,Seeds of Calamity,6.74,14.99,55,paid,47.01,5,8,39.4,,80.9,362,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1793170,Racine,2.49,9.99,75,paid,18.42,2,6,7.6,,62.5,360,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1780370,Mr. Rainer's Solve-It Service,2.99,5.99,50,paid,18.13,2,10,5.8,,98.3,346,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787790,Kirakira Monstars,3.79,18.99,80,paid,5.24,1,6,1.0,,56.5,336,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1790340,KUUKIYOMI: Consider It! ONLINE,4.49,8.99,50,paid,13.76,1,5,5.1,,49.8,333,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1781030,Fishing Paradiso,8.99,14.99,40,paid,31.93,3,9,16.7,,91.0,333,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1785910,SBK22,2.99,29.99,90,paid,14.88,2,6,5.3,,62.4,327,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770050,Total Tank Generals,9.99,24.99,60,paid,49.02,5,7,45.5,,74.2,325,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1783800,Crossroad OS,4.99,,0,paid,11.38,1,10,2.7,,98.4,315,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1769270,Spikair Volleyball,14.99,19.99,25,paid,17.19,2,9,5.5,,93.9,311,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1772060,Mirages,8.99,,0,paid,15.71,2,8,5.3,,80.0,300,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1763030,Master Key,4.79,11.99,60,paid,34.57,3,9,19.4,,90.8,293,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1779560,Donut Dodo,6.99,9.99,30,paid,11.9,1,10,2.9,,96.2,288,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1785940,COVEN,7.49,14.99,50,paid,8.39,1,9,1.7,,92.2,283,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770400,Re:BF,14.99,19.99,25,paid,40.63,4,8,29.0,,81.8,280,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1793260,Delivery INC,2.99,14.99,80,paid,24.07,2,7,11.7,,70.3,279,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1785300,Saint Maker - Horror Visual Novel,3.49,13.99,75,paid,26.25,2,9,12.3,,86.1,267,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1764700,ふりかけ☆スペイシー,14.99,,0,paid,15.43,1,10,4.5,,96.1,254,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1763830,My Truck Game,4.19,6.99,40,paid,3.99,1,8,0.6,,81.8,253,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786010,AETHERIS,4.99,24.99,80,paid,27.1,3,8,13.8,,79.8,252,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1767310,Midnight Mahjong,3.49,6.99,50,paid,7.62,1,7,1.7,,66.7,252,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1791790,Fire and Steel,6.99,,0,paid,2.03,1,8,0.2,,83.6,250,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1779180,Knight's Try,4.99,9.99,50,paid,14.77,1,9,4.3,,94.3,246,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1790490,Regular Factory: Escape Room,0.99,9.99,90,paid,12.56,1,9,3.4,,91.6,237,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1779460,My Name is Mayo 3,1.39,1.99,30,paid,18.55,2,9,6.2,,94.1,236,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1771070,Midnight Scenes: The Nanny,3.49,4.99,30,paid,5.41,1,10,0.8,,97.0,234,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1777750,Ninki Seiyuu: How to Make a Pop Voice Actress,7.99,39.99,80,paid,45.7,4,9,33.1,,91.8,233,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1778210,King Boo,2.99,,0,paid,60.7,5,10,56.1,,98.3,232,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1785120,Forsake: Urban horror,1.49,9.99,85,paid,21.84,2,8,9.4,,79.1,225,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1791910,Silent Rain,1.99,9.99,80,paid,11.16,1,7,3.2,,70.7,222,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795510,Rise of Rebellion～地罰上らば竜の降る～,4.49,8.99,50,paid,7.81,1,4,2.2,,44.5,218,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1762550,PixelOver,12.99,19.99,35,paid,13.82,1,9,4.1,,85.8,211,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795180,Ice Station Z,2.49,4.99,50,paid,39.79,4,8,29.0,,76.7,210,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787960,Milling machine simulator,19.99,,0,paid,18.23,2,9,6.4,,88.0,200,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1796180,Peculiar Tales of Mid-Lake Pavilion,1.99,3.99,50,paid,9.88,1,9,2.3,,90.1,192,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1777000,Cut to the Core,1.01,2.99,66,paid,9.98,1,9,2.2,,94.1,186,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787120,Sparkling Memories,7.99,,0,paid,12.11,1,8,3.4,,84.9,186,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1767570,Tour de France 2022,39.99,,0,paid,87.54,9,8,244.7,,76.3,177,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1785420,Orten Was The Case,4.49,14.99,70,paid,25.99,2,10,11.0,,95.4,173,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1768920,Splatter,7.49,14.99,50,paid,13.85,1,10,3.8,,96.0,173,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1772530,Toy Tactics,9.99,24.99,60,paid,12.62,1,9,3.4,86,93.4,166,Playtime is based on only a few players.
+1785000,Mokoko X,1.99,9.99,80,paid,12.89,1,9,3.7,,86.1,166,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1789090,Hello Goodboy,2.24,14.99,85,paid,15.8,1,9,5.0,,88.3,162,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1778500,Dee's Nuts,0.49,0.99,51,paid,18.79,2,10,6.2,,96.2,160,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1773320,Coin Treasures,,,0,free,24.9,2,8,12.2,,75.6,160,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1797930,Para Eyes,6.99,9.99,30,paid,31.85,3,10,15.7,,96.1,152,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1796870,SHINOBI NON GRATA,10.49,14.99,30,paid,17.46,2,10,5.4,,98.6,148,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787160,Cupid Nonogram,1.49,2.99,50,paid,22.09,2,9,8.5,,92.9,141,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766540,Wonderputt Forever,9.99,,0,paid,8.55,1,8,1.9,,84.3,140,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795470,Flooded,1.03,12.99,92,paid,34.92,3,8,21.8,,80.6,139,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795190,Speedball,8.99,29.99,70,paid,5.02,1,6,0.9,,64.7,139,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1773700,Hack and Slime,0.99,,0,paid,9.72,1,9,2.2,,90.5,137,"No critic score yet, so player reviews carry the quality rating."
+1796410,The Touryst,9.99,19.99,50,paid,7.68,1,9,1.6,,86.7,135,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1785440,Russian Train Trip,1.19,3.99,70,paid,6.64,1,5,1.5,,52.2,134,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1765560,Pill Baby,2.49,9.99,75,paid,25.29,2,9,11.2,,88.8,134,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786830,NecroBouncer,2.09,13.99,85,paid,26.01,3,8,12.8,,78.9,133,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1779960,Salome's Kiss,6.49,12.99,50,paid,20.91,2,9,8.2,,87.6,129,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795570,Aground Zero,9.99,19.99,50,paid,19.88,2,8,7.8,,82.0,128,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786230,Breakers Collection,10.99,19.99,45,paid,21.77,2,9,8.5,,91.1,124,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795430,Sakura Succubus 5,1.49,9.99,85,paid,106.55,10,9,757.7,,90.2,122,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1781010,Pine Hearts,7.79,12.99,40,paid,14.52,1,9,4.2,81,96.7,122,Playtime is based on only a few players.
+1771130,OPEN DOOR,1.6,6.99,77,paid,13.53,1,8,4.2,,79.7,118,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1778870,Intruder In Antiquonia,6.49,12.99,50,paid,10.68,1,9,2.6,,89.8,118,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1797630,Dance of Cards,0.99,9.99,90,paid,29.54,3,9,14.9,,88.1,118,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1783510,Bobok,2.89,4.99,42,paid,4.24,1,9,0.6,,93.2,117,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1560330,Utopos,4.99,,0,paid,9.11,1,4,2.9,,40.4,114,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1789370,Girl Genius: Adventures In Castle Heterodyne,8.99,29.99,70,paid,7.66,1,9,1.6,,88.5,113,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1799380,MAGLAM LORD,15.99,39.99,60,paid,37.59,4,6,27.5,,63.4,112,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1774220,Jubilee,3.99,9.99,60,paid,15.02,1,10,4.3,,96.4,112,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1777440,Kimi ga Nozomu Eien: Enhanced Edition,27.99,39.99,30,paid,1.76,1,9,0.1,,91.8,110,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1793150,Doomer,2.95,3.99,26,paid,5.68,1,7,1.1,,73.4,109,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1790360,Heist Kitty: Multiplayer Cat Simulator Game,2.99,14.99,80,paid,5.66,1,7,1.1,,72.2,108,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1794250,After Dark VR,,,0,free,6.83,1,6,1.5,,61.7,107,"No critic score yet, so player reviews carry the quality rating."
 659920,Transports,12.59,17.99,30,paid,24.69,2,7,12.4,,66.0,106,"No critic score yet, so player reviews carry the quality rating."
-1754260,Kill The Dragon,1.29,1.99,35,paid,4.29,1,8,0.7,,78.8,104,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745260,Girls Cairo Papyrus,4.99,,0,paid,10.65,1,5,3.3,,52.0,102,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1738890,Naval Hurricane,9.99,,0,paid,36.45,3,9,21.4,,91.1,101,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732090,Words Can Kill,1.99,7.99,75,paid,20.98,2,7,9.1,,72.3,101,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1727660,Space Yandere,,,0,free,4.59,1,9,0.7,,94.9,99,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1729180,Last Vanguard,5.99,14.99,60,paid,27.63,3,8,13.8,,83.8,99,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755870,The Monster Within,2.99,14.99,80,paid,80.01,8,8,161.2,,79.2,96,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1750350,Sebil Engineering,5.99,11.99,50,paid,7.08,1,10,1.2,,97.9,96,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1740420,Colors! Maze,0.59,0.99,40,paid,4.27,1,9,0.6,,88.2,93,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1760340,ReFactory,11.99,,0,paid,93.06,9,8,328.7,,78.5,93,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1743380,SCP: Doki Doki Anomaly,2.09,5.99,65,paid,7.67,1,9,1.5,,92.4,92,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1757680,Miner Gun Builder,7.99,,0,paid,15.14,1,8,4.9,,82.6,92,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1745780,Substance 3D Modeler 2025,149.99,,0,paid,43.85,4,7,36.6,,68.5,92,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1731170,Space Defender: Frontier Squadron,8.39,13.99,40,paid,23.96,2,10,9.3,,97.8,90,"No critic score yet, so player reviews carry the quality rating."
-1727270,Murderous Muses,4.19,13.99,70,paid,20.33,2,7,8.7,,69.0,87,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761010,The Immaculate Drag,1.99,,0,paid,8.18,1,10,1.6,,95.3,85,"No critic score yet, so player reviews carry the quality rating."
-1747900,Enchanted Blacksmith,4.99,9.99,50,paid,23.55,2,8,10.5,,82.1,84,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755890,Repit,1.99,9.99,80,paid,8.81,1,9,2.0,,86.9,84,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1725680,YouRiding - Surfing and Bodyboarding Game,9.99,,0,paid,27.58,3,8,13.9,,82.1,84,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1734250,Triple Take,1.04,6.99,85,paid,16.4,2,9,5.3,,88.8,80,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1746400,The Foretold: Westmark Legacy,4.99,19.99,75,paid,12.84,1,6,4.2,,58.8,80,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733840,Yurukill: The Calumniation Games,5.99,19.99,70,paid,21.42,2,8,9.1,,80.0,80,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739930,Marlon’s Mystery: The darkside of crime,9.99,,0,paid,32.35,3,9,17.7,,88.0,75,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1752060,Wild Dogs,4.99,9.99,50,paid,14.08,1,10,3.8,,97.3,75,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1723770,Heart Of Altai,5.59,7.99,30,paid,8.47,1,8,1.9,,81.1,74,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747510,An Architect's Adventure,9.99,,0,paid,54.36,5,10,44.4,,97.3,73,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1737400,Kick Bastards,3.89,12.99,70,paid,31.8,3,9,16.7,,90.3,72,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1731360,中国战疫,0.84,16.99,95,paid,1.25,1,8,0.1,,75.0,72,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1730140,LIGHT: Black Cat & Amnesia Girl,4.39,10.99,60,paid,20.76,2,8,8.3,,84.5,71,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1744120,Cannibals,1.79,8.99,80,paid,5.62,1,7,1.1,,73.2,71,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1734400,Mental Hospital - Child of Evil,0.89,5.99,85,paid,6.32,1,6,1.3,,62.1,66,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1724120,ASTRONAUTILUS,9.99,,0,paid,8.26,1,10,1.6,,95.3,64,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1761600,JETT: The Far Shore + Given Time,29.99,,0,paid,31.97,3,6,20.0,,64.5,62,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1743880,Andalia,,,0,free,19.74,2,8,7.6,,84.7,59,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733080,Creatures Of War,14.99,,0,paid,18.59,2,7,7.3,,74.6,59,"No critic score yet, so player reviews carry the quality rating."
-1732480,Takkoman -Kouzatsu World-,5.99,9.99,40,paid,11.4,1,9,2.9,,91.4,58,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747670,Jewel Match Twilight 3 Collector's Edition,2.49,9.99,75,paid,43.01,4,9,28.9,,93.0,57,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1747450,成土市的我 CTcity,3.99,,0,paid,13.32,1,9,3.9,,86.0,57,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1739340,Mr. Hopp's Manor Escape,3.99,,0,paid,18.72,2,9,6.3,,94.6,56,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1733610,Alpine - The Simulation Game,1.99,19.99,90,paid,21.05,2,6,10.1,,55.4,56,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1736270,They Are Coming!,2.99,9.99,70,paid,21.83,2,5,11.4,,49.1,55,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1741130,Pacific General,3.99,9.99,60,paid,26.68,3,8,13.6,,77.8,54,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1748600,Sainthood,4.99,9.99,50,paid,12.26,1,9,3.1,,94.4,54,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1735110,Museum of Mechanics: Lockpicking,5.99,9.99,40,paid,3.79,1,7,0.6,,71.7,53,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1758220,13:ORIGIN - Chapter One,1.19,5.99,80,paid,22.17,2,9,9.1,,86.5,52,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1732220,The Crown of Wu,2.19,19.99,89,paid,7.28,1,8,1.6,,75.0,52,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1757890,Elohim Eternal: The Babel Code,3.49,9.99,65,paid,28.88,3,9,13.5,,94.1,51,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
-1755570,Matching Cats,0.99,1.99,50,paid,6.26,1,8,1.2,,82.4,51,"No critic score yet, so player reviews carry the quality rating."
+1793380,Roll The Cat,2.99,,0,paid,10.55,1,10,2.4,,95.2,105,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1779710,SEARCH ALL - ANIMALS,0.71,2.99,76,paid,1.94,1,7,0.2,,69.2,104,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770490,PAW Patrol: Grand Prix,11.99,29.99,60,paid,32.45,3,8,19.4,,77.7,103,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1795010,Funtasia,1.49,14.99,90,paid,19.59,2,6,8.9,,55.3,103,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1793350,Blue Fire: Void Maker,,,0,free,4.09,1,7,0.6,,74.5,102,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1776590,Dark Gravity: Prologue,,,0,free,5.71,1,9,1.0,,85.3,102,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1774380,Cine Tracer 2,89.99,,0,paid,7.39,1,3,2.3,,32.3,99,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1794950,LOST BUBBLES: Sweet mates,2.39,2.99,20,paid,18.99,2,7,7.7,,70.4,98,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1799520,The Legend of Pomodoro,4.89,6.99,30,paid,62.75,6,8,74.4,,83.5,97,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1776840,Overbowed,1.79,8.99,80,paid,16.06,1,9,5.0,,92.6,94,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1764400,Tea For God,4.99,19.99,75,paid,22.86,2,9,8.9,,94.6,93,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1792600,Dusk Diver 2,24.99,49.99,50,paid,41.05,4,9,27.5,,89.0,91,"No critic score yet, so player reviews carry the quality rating."
+1790630,Astral Masters,2.49,4.99,50,paid,17.2,2,9,5.7,,91.1,90,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1764270,Garage Flipper,1.49,14.99,90,paid,12.56,1,4,4.9,,41.6,89,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770830,Virtual Maid Streamer Ramie,3.89,12.99,70,paid,13.98,1,10,3.8,,96.6,88,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786800,Call of Senpai: Waifu Warfare,0.69,1.99,65,paid,3.19,1,5,0.5,,45.5,88,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1771210,Tear Factory,0.89,0.99,10,paid,2.63,1,9,0.3,,90.8,87,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1771990,Nyaaaanvy,3.99,9.99,60,paid,7.3,1,10,1.3,,96.3,82,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1765690,World Wide Hack,13.59,16.99,20,paid,24.53,3,6,12.6,,60.5,81,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1776930,Undergrave,3.99,9.99,60,paid,26.08,2,9,12.0,,87.5,80,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1792890,Dreamy Planet,3.49,6.99,50,paid,12.37,1,8,3.7,,77.2,79,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1765160,封神榜  伏魔三太子（重制版）,3.99,7.99,50,paid,40.32,4,7,30.7,,70.3,74,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1769510,FEWAR-DVD,,,0,free,18.64,2,10,6.2,,95.9,73,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1772720,Village of Zombies,,,0,free,5.86,1,8,1.1,,81.9,72,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1788940,Shadows: Price For Our Sins,3.74,14.99,75,paid,20.0,2,7,8.4,,70.8,72,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1776170,Barton Lynch Pro Surfing,39.99,49.99,20,paid,26.32,3,8,13.2,,77.8,72,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1794300,BLUE WISH DESIRE,6.74,8.99,25,paid,12.78,1,10,3.2,,100.0,71,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1797490,Showbiz Tycoon,8.24,10.99,25,paid,24.14,2,8,11.1,,81.4,70,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1767270,Forest adventure,0.49,0.99,51,paid,5.92,1,7,1.1,,70.8,65,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1777820,Toilet Flushing Simulator,0.49,0.99,51,paid,3.4,1,9,0.4,,92.3,65,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787320,The Atlas Mystery: A VR Puzzle Game,5.99,14.99,60,paid,10.34,1,9,2.5,,87.5,64,"No critic score yet, so player reviews carry the quality rating."
+1780260,Challenge Dream Cat,0.49,0.99,51,paid,24.62,2,8,11.3,,82.8,64,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1787810,Song in the Smoke,10.49,29.99,65,paid,45.58,4,8,36.2,78,85.9,64,Playtime is based on only a few players.
+1794490,SPY RUMBLE,,,0,free,25.13,3,7,12.8,,65.6,64,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1772310,Grey Heritage: Faded Vision,5.99,14.99,60,paid,24.05,2,8,11.0,,80.6,62,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1772180,Eat Colors,,,0,free,2.21,1,9,0.2,,90.2,61,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786480,Like No Other: The Legend Of The Twin Books,3.99,15.99,75,paid,8.68,1,8,1.9,,85.0,60,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1788120,French Crime Detective Game,7.99,19.99,60,paid,24.46,2,9,10.6,,88.3,60,"No critic score yet, so player reviews carry the quality rating."
+1799560,Larry The Unlucky Part 3,1.99,,0,paid,13.12,1,8,3.8,,84.5,58,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1775470,Romino's Adventure,,,0,free,20.67,2,9,7.6,,93.1,58,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1786930,Steelborn,3.74,14.99,75,paid,10.52,1,8,2.8,,80.7,57,"No critic score yet, so player reviews carry the quality rating."
+1764810,TitTok 2,0.49,4.99,90,paid,10.49,1,9,2.6,,85.7,56,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770660,Deluded I,1.99,,0,paid,6.13,1,7,1.2,,74.5,55,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1781960,Sigil of the Magi,7.19,17.99,60,paid,16.44,2,7,6.0,,72.7,55,"No critic score yet, so player reviews carry the quality rating."
+1771440,Bomb Club Deluxe,1.99,7.99,75,paid,33.22,3,10,16.2,,100.0,53,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1770230,SudoKube,1.99,,0,paid,27.77,3,8,14.6,,77.4,53,"No critic score yet, so player reviews carry the quality rating."
+1787030,Safari Cannon,0.49,0.99,51,paid,11.76,1,8,3.2,,84.6,52,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1766810,SnOut 2,3.99,,0,paid,5.1,1,9,0.8,,90.4,52,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1799280,PABG: PLAYER ANIME BATTLEGROUNDS,1.51,1.99,24,paid,2.52,1,7,0.3,,70.6,51,"No critic score yet, so player reviews carry the quality rating."
+1764730,История бомжа 2: полицейский беспредел,0.49,0.99,51,paid,3.18,1,7,0.4,,68.0,50,"No critic score yet, so player reviews carry the quality rating. Playtime is based on only a few players."
+1762400,I Am a Rock,0.99,1.99,50,paid,2.91,1,9,0.3,,90.0,50,"No critic score yet, so player reviews carry the quality rating."
 1731410,Monastery,15.99,,0,paid,29.47,3,10,13.8,,95.6,45,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1755340,Inner Ashes,2.39,11.99,80,paid,16.27,1,9,5.0,,93.3,45,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1732800,Cascade Tactics,9.99,,0,paid,32.55,3,8,19.6,,77.3,44,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1740570,CURSED NIGHT - The House,0.87,7.99,89,paid,6.3,1,8,1.2,,81.8,44,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1738490,からかい上手の高木さんVR 2学期,13.99,,0,paid,7.6,1,9,1.5,,90.9,44,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1728680,Legendary Tales: Stolen Life Collector's Edition,9.99,,0,paid,20.89,2,10,7.5,,95.5,44,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1736490,Lazy Girl,0.49,0.99,51,paid,25.89,3,6,13.9,,60.5,43,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1726410,Seal of Evil,1.99,9.99,80,paid,3.5,1,8,0.5,,79.1,43,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1752730,Billy Bumbum: A Cheeky Puzzler,3.89,12.99,70,paid,40.46,4,10,24.9,,95.3,43,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1724980,The Lone Blade,1.49,9.99,85,paid,11.04,1,9,2.7,,92.9,42,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1760640,Awakened Evil,2.71,7.99,66,paid,15.02,1,10,4.2,,97.6,42,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1730930,Backrooms Exploration,3.19,7.99,60,paid,16.37,2,5,7.0,,48.8,41,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1750490,Bumballon,1.49,4.99,70,paid,8.92,1,10,1.8,,97.6,41,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1743710,100 Doors - Escape from Prison,3.99,9.99,60,paid,26.57,3,7,14.0,,67.5,40,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1728690,Legendary Tales: Cataclysm Collector's Edition,9.99,,0,paid,18.59,2,8,7.0,,82.1,39,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1753050,My Inner Darkness Is A Hot Anime Girl!,0.99,4.99,80,paid,6.37,1,9,1.1,,92.3,39,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1737110,Endeavor: Rite of Passage,13.39,19.99,33,paid,6.06,1,9,1.1,,86.8,38,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1761040,Gear of Glass: Eolarn's war,4.49,14.99,70,paid,14.79,1,8,4.7,,84.2,38,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1729050,The Fox in the Forest,3.49,6.99,50,paid,16.83,2,9,5.7,,86.8,38,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1735850,Mission 1985,9.99,,0,paid,21.89,2,9,8.7,,89.2,37,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1746560,Blacken Slash,0.99,9.99,90,paid,8.17,1,9,1.7,,91.9,37,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1725350,Mari and Bayu - The Road Home,1.94,12.99,85,paid,17.4,2,5,7.3,,54.3,35,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1747680,Faraway: Jungle Escape,1.49,4.99,70,paid,16.48,2,6,6.2,,62.9,35,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1724100,Morbid Inhale,1.99,9.99,80,paid,23.52,2,9,10.2,,85.7,35,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1770500,Gigantosaurus: Dino Kart,7.99,39.99,80,paid,1.92,1,6,0.2,,64.4,45,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1783090,Marmoset,0.49,0.99,51,paid,10.91,1,9,2.8,,86.7,45,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1794390,Drug Business,9.99,,0,paid,10.09,1,4,3.3,,43.2,44,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1781840,里帰り | Satogaeri,0.89,2.99,70,paid,4.42,1,8,0.7,,76.7,43,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1775460,LANDNAV,24.99,,0,paid,12.65,1,10,3.2,,97.7,43,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1794400,Plinko Panic!,7.99,,0,paid,12.37,1,9,3.4,,87.8,41,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1783750,Winds & Leaves,5.99,29.99,80,paid,12.83,1,7,4.0,,72.5,40,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1775220,Echoes,3.49,9.99,65,paid,32.59,3,9,17.1,,92.3,39,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1770440,Breadbox,2.99,11.99,75,paid,23.95,2,10,9.3,,97.4,39,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1795770,Pretty Girls Rivers (Shisen-Sho),1.99,4.99,60,paid,7.56,1,8,1.6,,82.1,39,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1798600,Trigo,1.99,,0,paid,9.07,1,8,2.1,,84.2,38,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1787800,MotoX,7.99,,0,paid,2.08,1,2,0.4,,21.1,38,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788410,BOT.vinnik Chess: Mid-Century USSR Championships,1.19,1.99,40,paid,7.04,1,9,1.3,,91.7,36,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788430,BOT.vinnik Chess: Late USSR Championships,1.19,1.99,40,paid,7.67,1,9,1.6,,88.9,36,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1782480,Tormentis,19.99,,0,paid,72.87,7,9,104.1,,88.2,34,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
 1358830,Operator,,,0,free,24.42,2,9,10.3,,91.2,34,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1740050,Sleeping Beauty: Hidden Objects,3.74,4.99,25,paid,17.15,2,10,5.3,,97.1,34,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1736250,Code Dread,4.99,,0,paid,4.11,1,5,0.7,,50.0,32,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1724880,Animation Sketchpad,19.99,,0,paid,26.45,3,7,14.0,,65.6,32,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1729100,Chameleon - DYH,2.99,4.99,40,paid,9.07,1,10,1.8,,100.0,31,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1748160,Warlordocracy,3.74,4.99,25,paid,3.77,1,9,0.5,,93.5,31,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1747690,Faraway: Arctic Escape,1.49,4.99,70,paid,16.88,2,7,6.2,,74.2,31,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1750640,Dear Agony Aunt,1.99,3.99,50,paid,6.26,1,10,1.0,,96.7,30,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1733030,Knights of the Tiny Table,3.99,,0,paid,7.27,1,8,1.5,,79.3,29,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1729250,Dashpong,3.99,9.99,60,paid,5.8,1,9,1.0,,86.2,29,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1758370,18Korea,6.79,19.99,66,paid,16.23,2,6,6.2,,60.7,28,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1730540,Alchemistry,1.99,4.99,60,paid,23.52,2,8,10.6,,81.5,27,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1743720,Typer Hero (打字英雄),1.99,,0,paid,4.07,1,7,0.6,,73.1,26,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1729170,Eternal Warfare,4.79,11.99,60,paid,47.07,4,10,31.7,,100.0,26,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1735790,Mystery Box: Hidden Secrets,3.59,5.99,40,paid,24.47,2,7,11.9,,73.1,26,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1725860,Keng's Little Universe,6.49,12.99,50,paid,11.01,1,9,2.8,,88.5,26,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1760040,Fleshport,8.99,,0,paid,23.82,2,10,9.0,,100.0,25,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1728390,Phantom Thief Mew's Secret Prima,3.05,6.1,50,paid,6.77,1,9,1.2,,92.0,25,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1744200,City Legends: The Curse of the Crimson Shadow Collector's Edition,4.79,7.99,40,paid,17.47,2,8,6.2,,83.3,24,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1745710,"Cato, the cat",1.99,,0,paid,84.7,8,8,186.4,,83.3,24,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1747580,SGS Fall Weiss,12.49,24.99,50,paid,21.43,2,9,8.2,,91.3,23,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1730760,Color Connect VR - Puzzle Game,0.99,9.99,90,paid,5.54,1,10,0.9,,95.7,23,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1742340,Submarine VR,9.99,,0,paid,3.03,1,7,0.4,,71.4,21,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1743930,Froggo Swing 'n Grapple,4.99,,0,paid,12.16,1,10,3.1,,95.0,20,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
-1738670,Fairground Power Polyp Simulator,1.39,6.99,80,paid,4.04,1,9,0.5,,94.7,19,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1732140,Motivational Hero Vol. 2,0.99,,0,paid,4.04,1,9,0.5,,94.7,19,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1734820,Pixelpart,19.99,24.99,20,paid,6.81,1,10,1.1,,100.0,19,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1737450,Motorcycle Biker Simulator,3.99,,0,paid,2.24,1,5,0.3,,50.0,18,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1725270,Ekoh Beach,5.59,7.99,30,paid,1.73,1,7,0.2,,72.2,18,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1744050,Hidden Words,2.99,4.99,40,paid,9.06,1,8,2.2,,77.8,18,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1762120,The Cruise 2,,,0,free,5.1,1,9,0.8,,88.2,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1747310,Catana,2.09,6.99,70,paid,22.14,2,9,8.9,,88.2,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1754790,Fate of the Pharaoh,0.99,9.99,90,paid,16.17,2,8,5.5,,82.4,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1743370,Infinite Widgets,1.99,3.99,50,paid,5.75,1,5,1.3,,47.1,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1756330,Secrets of Magic 5: Back to School,2.99,9.99,70,paid,31.74,3,9,16.0,,94.1,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1735160,HAJWALA LINE,2.99,,0,paid,6.82,1,8,1.4,,81.2,16,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1764240,Jewel Match Atlantis Solitaire 3 - Collector's Edition,3.24,12.99,75,paid,66.36,6,8,84.5,,84.8,33,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1795110,150+ Classic Card Games Pack,1.49,14.99,90,paid,70.92,7,7,117.7,,69.7,33,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1764550,100 Pumpkins,0.99,1.99,50,paid,4.18,1,9,0.6,,90.6,32,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1786820,Nonogram Animals,1.79,2.99,40,paid,16.91,2,9,5.4,,93.8,32,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1765990,PuckOFF,10.04,14.99,33,paid,6.48,1,7,1.3,,67.7,31,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1775520,The Soul Stone War 2,4.95,7.99,38,paid,15.38,1,9,4.8,,90.0,30,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1786030,Hidden Motives: The Diamond Rush Collector's Edition,7.99,,0,paid,8.7,1,2,3.6,,23.3,30,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1780290,Let's Puzzle,7.99,,0,paid,2.06,1,10,0.2,,96.7,30,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1776490,Now Boarding,9.99,,0,paid,35.01,3,8,21.5,,82.8,29,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789560,ReDrawn: The Painted Tower Collector's Edition,6.99,19.99,65,paid,24.17,2,8,11.6,,75.0,28,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789180,Zoo Seeker,1.79,5.99,70,paid,3.49,1,10,0.4,,96.4,28,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1769130,The Ancients,6.99,19.99,65,paid,7.28,1,5,1.8,,51.9,27,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1769630,Grim Tales: Crimson Hollow Collector's Edition,6.99,19.99,65,paid,15.22,1,8,5.2,,77.8,27,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1766830,Louder Than Words ~The Story of a Field Trip~,,,0,free,11.66,1,8,3.2,,81.5,27,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1766340,Professor of Magical Studies,6.74,8.99,25,paid,104.74,10,8,2004.5,,84.0,25,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1767580,Twin Mind: Power of Love Collector's Edition,7.99,,0,paid,13.96,1,10,3.7,,100.0,24,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1792520,Rock Star Manager,0.99,1.99,50,paid,7.89,1,7,1.8,,66.7,24,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1785220,MAGIC CHAOS,2.79,6.99,60,paid,2.11,1,9,0.2,,91.3,23,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1778200,Minigunner,11.99,15.99,25,paid,71.13,6,10,86.3,,95.7,23,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1767190,Threaded,5.99,11.99,50,paid,22.88,2,10,8.4,,100.0,23,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1781730,502's Arcade,2.99,9.99,70,paid,9.33,1,9,2.1,,90.9,22,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1791660,Dollhouse: Behind the Broken Mirror,3.99,19.99,80,paid,14.06,2,5,5.2,,52.4,21,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1767700,Kid Hallow,2.49,9.99,75,paid,47.67,4,10,32.5,,100.0,21,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1766270,Join Rush Attack / 加入突袭,0.74,4.99,85,paid,5.76,1,8,1.1,,75.0,20,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1789050,Fuchian Chronicles,4.79,7.99,40,paid,33.6,3,10,17.6,,95.0,20,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift."
+1763180,Wormatozoa,,,0,free,15.78,1,9,5.0,,90.0,20,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1790330,The Spanish Privateer,7.49,14.99,50,paid,25.57,2,8,11.9,,84.2,19,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789620,Brimstone Manor,2.99,4.99,40,paid,11.24,1,8,3.1,,78.9,19,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789360,Void Grimm,9.74,14.99,35,paid,8.02,1,8,1.8,,77.8,18,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1776600,Clutter 12: It's About Time - Collector's Edition,3.24,12.99,75,paid,18.81,2,9,6.7,,88.9,18,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1766150,Robo Vacuum Simulator,14.99,,0,paid,41.0,4,8,29.4,,82.4,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788890,Argonauts Agency: Glove of Midas,1.49,14.99,90,paid,13.95,1,6,4.7,,64.7,17,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1767950,Slime Dice,1.99,3.99,50,paid,12.87,1,9,3.4,,93.8,16,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
 1176060,Wigged Out,5.59,6.99,20,paid,3.14,1,10,0.3,,100.0,16,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1742940,Poly Puzzle: Furries,0.59,1.99,70,paid,8.33,1,6,2.1,,56.2,16,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1743230,Time of the Clones,0.49,1.99,75,paid,17.03,2,9,5.5,,93.3,15,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1735610,Multiply Factory,2.49,4.99,50,paid,9.66,1,9,2.1,,93.3,15,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1758440,Survival: Zombies aHead,0.49,0.99,51,paid,5.41,1,10,0.8,,100.0,15,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1749310,Netherspace,,,0,free,1.4,1,8,0.1,,78.6,14,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1740170,Tap Tap Builder,4.99,,0,paid,20.05,2,8,8.2,,78.6,14,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1723720,Suddenly Meow,3.99,7.99,50,paid,81.71,8,6,201.6,,64.3,14,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1727320,Phoenix Pro Theater Media Player,8.99,,0,paid,3.67,1,8,0.5,,84.6,13,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1754740,Gems of Magic: Father's Day,9.99,,0,paid,9.55,1,5,2.8,,50.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1759160,HPL: Nyarlathotep Rising,11.24,24.99,55,paid,9.4,1,7,2.4,,66.7,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1739150,Spookity Hollow,0.89,2.99,70,paid,16.22,1,9,5.1,,91.7,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1740890,I Love Finding Pups,4.99,9.99,50,paid,15.05,1,8,4.9,,81.8,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1747800,Legendary Mahjong 2,7.49,9.99,25,paid,56.64,5,10,46.8,,100.0,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1741730,FORTRESS DEFENDER,4.99,,0,paid,15.18,1,9,4.7,,90.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1741230,Fantasy Heroes 4D / Character Maker,19.99,,0,paid,13.79,1,10,3.6,,100.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1735300,Gest!,3.99,,0,paid,50.63,5,9,41.9,,90.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1798350,Panda Punch,0.99,4.99,80,paid,8.98,1,9,2.0,,86.7,15,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1781380,Jumphobia: Homeward Bound,9.99,,0,paid,21.48,2,8,9.2,,78.6,14,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1790470,Halloween Stories: The Neglected Dead Collector's Edition,6.99,19.99,65,paid,11.22,1,8,3.1,,78.6,14,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1796980,CareUEyes - Blue Light Filter,29.99,,0,paid,6.08,1,9,1.0,,92.9,14,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1768530,MIYAMOTO S,8.99,,0,paid,7.97,1,8,1.8,,76.9,13,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1781430,NotiVR,5.59,6.99,20,paid,3.74,1,8,0.5,,84.6,13,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1785270,L.O.L. Surprise! B.B.s BORN TO TRAVEL,7.99,39.99,80,paid,12.81,1,8,3.7,,84.6,13,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1764010,Gold Miner,0.87,7.99,89,paid,3.61,1,4,0.7,,38.5,13,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1769280,LTO Arcade,,,0,free,6.96,1,10,1.2,,100.0,13,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1784160,Ilum,4.99,9.99,50,paid,102.47,10,8,708.0,,83.3,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1797580,Square Shooter,1.99,,0,paid,5.24,1,9,0.8,,91.7,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1778770,Academy of Magic: The Great Dark Wizard's Curse,8.99,,0,paid,19.07,2,8,7.2,,83.3,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1782050,Bloxi: The Word Game,4.99,,0,paid,10.08,1,8,2.7,,75.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1798160,Gaslamp Cases 2,5.99,7.99,25,paid,51.33,5,8,50.1,,75.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1774650,Fossilfuel VR: Raptor Isolation,0.99,9.99,90,paid,20.77,2,6,9.6,,58.3,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1782750,Hydra Lists: Roll Table Maker,2.99,,0,paid,3.66,1,10,0.4,,100.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1781050,Robin Hood: Spring of Life,2.09,6.99,70,paid,23.74,2,8,11.2,,75.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1786290,Puzzle Art: Reptiles,9.99,,0,paid,8.99,1,8,2.2,,75.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788920,New Lands,1.49,14.99,90,paid,28.54,3,8,15.6,,75.0,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788930,New Lands 2 Collector's Edition,1.49,14.99,90,paid,11.53,1,6,3.6,,58.3,12,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1775170,Hidden Investigation: Who did it?,0.99,9.99,90,paid,8.79,1,3,3.4,,27.3,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1772620,Bad Guy: Neighborhood,4.99,19.99,75,paid,5.78,1,7,1.1,,72.7,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1798130,ReTox,13.77,16.2,15,paid,15.61,1,10,4.4,,100.0,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1768400,Archetype Arcadia,11.99,29.99,60,paid,57.02,5,8,60.1,,81.8,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1786300,Puzzle Art: Rodents,9.99,,0,paid,8.08,1,6,1.9,,63.6,11,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1799570,Maverta,9.99,,0,paid,4.61,1,4,1.0,,40.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1796920,Sword of Elpisia,7.49,14.99,50,paid,41.16,4,9,27.4,,90.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1774130,QontoWars,,,0,free,1.34,1,9,0.1,,90.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1762450,Haunted Hotel: The Axiom Butcher Collector's Edition,6.99,19.99,65,paid,17.3,2,9,5.8,,90.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788880,Argonauts Agency: Chair of Hephaestus,1.49,14.99,90,paid,20.06,2,7,8.5,,70.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788910,Argonauts Agency: Missing Daughter,14.99,,0,paid,18.48,2,7,7.4,,70.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789500,Boris the Sloth,0.99,,0,paid,8.7,1,9,1.9,,90.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
 590660,Shop Tycoon The Boss,4.99,,0,paid,5.45,1,4,1.3,,40.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1730450,Fira,0.69,4.99,86,paid,9.88,1,6,2.7,,62.5,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1756340,FishWitch Halloween,2.99,9.99,70,paid,26.93,3,9,12.7,,87.5,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1740670,VZX Creative,11.99,,0,paid,55.13,6,7,60.2,,71.4,7,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1724570,Plunger Simulator,2.49,4.99,50,paid,5.89,1,8,1.1,,83.3,6,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1729810,ボク姫PROJECT,34.99,69.99,50,paid,22.08,2,10,7.9,,100.0,5,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-1749210,Tile Connect - Onet Match,0.99,1.99,50,paid,91.17,10,5,814.5,,50.0,2,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
-2307150,BOM BOM BOMBIAN  ～ ボン ボン ボンビアン ～,9.99,,0,paid,1.72,1,10,0.1,,100.0,1,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+596070,Dr Snipes Hockey VR,19.99,,0,paid,1.53,1,2,0.2,,20.0,10,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788960,True Detective Solitaire 2,14.99,,0,paid,19.14,2,6,8.5,,55.6,9,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789600,Devil on Your Shoulder,4.96,6.99,29,paid,23.96,2,9,10.3,,87.5,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1793200,Fear Of The Darkness,5.99,11.99,50,paid,12.11,1,9,3.3,,87.5,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1793210,DayDream Mosaics,1.79,8.99,80,paid,51.46,5,8,50.4,,75.0,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1771820,ItemShop,32.49,64.99,50,paid,14.26,2,5,5.5,,50.0,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1795340,Drynk: Board and Drinking Game,5.99,,0,paid,22.73,2,6,10.9,,62.5,8,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1767150,First Time in Paris,5.99,11.99,50,paid,27.7,2,10,11.7,,100.0,7,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1769010,Hockey VR,4.99,,0,paid,3.76,1,6,0.6,,57.1,7,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1786260,Puzzle Art: Horses,9.99,,0,paid,5.84,1,4,1.4,,42.9,7,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1798520,Froggerty Arcade 2,1.59,1.99,20,paid,7.71,1,2,3.4,,16.7,6,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1781040,Super Kakuro - Cross Sums,1.19,2.99,60,paid,4.67,1,2,1.5,,16.7,6,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1789160,PixageFX Pixel Art,11.04,12.99,15,paid,17.85,2,10,5.5,,100.0,6,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1780410,Christmas Slots - Casino Game,2.99,,0,paid,2.86,1,8,0.3,,80.0,5,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1795760,Void Heart,4.99,,0,paid,12.95,1,8,3.9,,80.0,5,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1770360,Desert Magic Adventures,0.67,1.99,66,paid,4.36,1,4,0.9,,40.0,5,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1763290,Fight Club - All Stars,4.99,,0,paid,2.72,1,5,0.4,,50.0,4,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1774810,Laruaville 10 Match 3 Puzzle,4.99,9.99,50,paid,21.81,2,5,11.3,,50.0,4,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1772800,Airborne Motocross,1.49,4.99,70,paid,10.92,1,10,2.5,,100.0,3,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1793000,Unfair Souls: Darkest Grind,3.99,,0,paid,14.7,1,10,4.0,,100.0,3,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1782080,Das Boot: German U-Boat Simulation,1.74,6.99,75,paid,12.15,1,10,2.9,,100.0,3,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1766180,Cards Matching Memory Game,0.99,1.99,50,paid,29.46,3,10,13.1,,100.0,2,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1788860,labyrinth inf,0.99,,0,paid,6.83,1,5,1.6,,50.0,2,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1769750,Jumpilla,0.8,2.99,73,paid,10.78,1,10,2.4,,100.0,2,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
+1778760,Hidden Investigation 2: Homicide,0.99,9.99,90,paid,3.8,1,1,1.7,,0.0,1,"No critic score yet, so player reviews carry the quality rating. Only a handful of player reviews so far, so this value may shift. Playtime is based on only a few players."
